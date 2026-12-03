@@ -538,6 +538,37 @@
   footerDiv.innerHTML = footer;
   document.body.appendChild(footerDiv);
 
+  // ── FESTIVE SEASON (Dec. 1 to Jan. 6) ──
+  // The Holiday Edition: /festive.css adds string lights, a greeting, gentle snow
+  // and candy-stripe rules to every page, with no page or template edits.
+  // ?festive=on previews it out of season; ?festive=off hides it and remembers
+  // that on this device; ?festive=reset forgets that. To retire it, delete this block.
+  (function(){
+    var m = /[?&]festive=(on|off|reset)\b/.exec(location.search), saved = null;
+    try{ saved = localStorage.getItem('observerFestive'); }catch(e){}
+    var d = new Date();
+    var inSeason = d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6);
+    var on = inSeason && saved !== 'off';
+    if(m){
+      if(m[1] === 'on') on = true;
+      else if(m[1] === 'off'){ on = false; try{ localStorage.setItem('observerFestive', 'off'); }catch(e){} }
+      else { try{ localStorage.removeItem('observerFestive'); }catch(e){} on = inSeason; }
+    }
+    if(!on) return;
+    document.documentElement.classList.add('obs-festive');
+    var link = document.createElement('link');
+    link.rel = 'stylesheet'; link.href = '/festive.css';
+    document.head.appendChild(link);
+    var top = document.createElement('div');
+    top.className = 'obs-festive-top';
+    top.setAttribute('aria-hidden', 'true');
+    top.innerHTML = '<div class="obs-lights" style="height:34px"></div>' +
+      '<div class="obs-festive-bar" style="min-height:30px">' +
+      '<span data-en>Happy holidays from your neighbours at The Ormstown Observer</span>' +
+      '<span data-fr>Joyeuses Fêtes de la part de vos voisins de The Ormstown Observer</span></div>';
+    document.body.insertBefore(top, document.body.firstChild);
+  })();
+
   // ── HAMBURGER LOGIC ──
   var burger  = document.getElementById('obs-hamburger');
   var drawer  = document.getElementById('obs-drawer');

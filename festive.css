@@ -1,0 +1,109 @@
+/* ============================================================
+   festive.css — the Holiday Edition (seasonal layer)
+
+   A decoration layer, not a second design system: it reuses the
+   Observer's tokens (--paper, --muted, --border, --accent ...) and
+   adds only string lights, a greeting line, gentle snow and
+   candy-stripe rules. Nothing here changes layout, type sizes or
+   colours of content, so every page stays readable and the
+   Night Edition (dark) keeps working.
+
+   HOW IT LOADS — observer-header.js, which every page already
+   loads, adds it. No page or template needs editing. It switches
+   on by itself from Dec. 1 to Jan. 6. To preview out of season
+   add ?festive=on to any URL; ?festive=off hides it and remembers
+   that on the reader's device; ?festive=reset forgets that.
+   To retire it, delete the FESTIVE block in observer-header.js.
+
+   When it is on, observer-header.js adds class "obs-festive" to
+   <html> and puts <div class="obs-festive-top"> (lights + greeting)
+   first in <body>. Both carry aria-hidden / are decorative.
+
+   Motion is gentle (slow twinkle, slow snow) and switches off for
+   readers who ask for reduced motion. Print stays plain.
+   ============================================================ */
+
+html.obs-festive {
+  --fest-red:   #c0262c;
+  --fest-green: #2f7a4f;
+  --fest-gold:  #d9a93f;
+  --fest-cream: #fff2c9;
+  --fest-snow:  rgba(110, 135, 185, .55);
+}
+:root[data-theme="dark"].obs-festive {
+  --fest-red:   #e0525a;
+  --fest-green: #5fd08a;
+  --fest-snow:  rgba(255, 255, 255, .65);
+}
+
+/* ── String lights + greeting ─────────────────────────────── */
+.obs-festive-top { background: var(--paper); position: relative; z-index: 1; }
+
+.obs-lights {
+  position: relative; height: 34px; overflow: hidden;
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='34' viewBox='0 0 120 34'><path d='M0 4 Q60 30 120 4' fill='none' stroke='%23566074' stroke-width='1.6'/></svg>") repeat-x 0 0 / 120px 34px;
+}
+/* two sets of bulbs that twinkle in turn */
+.obs-lights::before, .obs-lights::after {
+  content: ""; position: absolute; inset: 0;
+  background-repeat: repeat-x; background-size: 120px 34px;
+  animation: obs-twinkle 3.2s ease-in-out infinite alternate;
+}
+.obs-lights::before {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='34' viewBox='0 0 120 34'><g><circle cx='15' cy='16' r='10' fill='%23ff5a4f' opacity='.28'/><ellipse cx='15' cy='15.5' rx='4' ry='5.6' fill='%23ff5a4f'/><circle cx='75' cy='22' r='10' fill='%23ffd36b' opacity='.3'/><ellipse cx='75' cy='21.5' rx='4' ry='5.6' fill='%23ffd36b'/></g></svg>");
+}
+.obs-lights::after {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='34' viewBox='0 0 120 34'><g><circle cx='45' cy='22' r='10' fill='%235fd08a' opacity='.28'/><ellipse cx='45' cy='21.5' rx='4' ry='5.6' fill='%235fd08a'/><circle cx='105' cy='16' r='10' fill='%236fb6ff' opacity='.28'/><ellipse cx='105' cy='15.5' rx='4' ry='5.6' fill='%236fb6ff'/></g></svg>");
+  animation-delay: -1.6s; animation-direction: alternate-reverse;
+}
+@keyframes obs-twinkle { from { opacity: .6; } to { opacity: 1; } }
+
+.obs-festive-bar {
+  min-height: 30px; padding: 4px 16px 8px; text-align: center;
+  font: italic 14px/1.5 'Source Serif 4', Georgia, serif; letter-spacing: .03em;
+  color: var(--muted); border-bottom: 1px solid var(--border);
+}
+.obs-festive-bar .obs-star { color: var(--fest-red); font-style: normal; margin: 0 .55em; }
+
+/* ── Candy-stripe rules ───────────────────────────────────── */
+html.obs-festive .obs-footer {
+  background-image: repeating-linear-gradient(90deg,
+    var(--fest-red) 0 14px, #ffffff 14px 20px, var(--fest-green) 20px 34px, #ffffff 34px 40px);
+  background-size: 100% 5px; background-repeat: no-repeat; background-position: top;
+}
+:root[data-theme="dark"].obs-festive .obs-footer {
+  background-image: repeating-linear-gradient(90deg,
+    var(--fest-red) 0 14px, #2a3342 14px 20px, var(--fest-green) 20px 34px, #2a3342 34px 40px);
+}
+
+/* section rules in articles take a touch of gold */
+html.obs-festive h2 { border-top-color: var(--fest-gold); }
+
+/* ── Gentle snow ──────────────────────────────────────────── */
+html.obs-festive::after {
+  content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none;
+  background-image:
+    radial-gradient(2.8px 2.8px at 40px 60px,  var(--fest-snow) 55%, transparent 60%),
+    radial-gradient(2.2px 2.2px at 190px 200px, var(--fest-snow) 55%, transparent 60%),
+    radial-gradient(3.4px 3.4px at 110px 320px, var(--fest-snow) 55%, transparent 60%),
+    radial-gradient(2.4px 2.4px at 330px 120px, var(--fest-snow) 55%, transparent 60%),
+    radial-gradient(3px 3px at 260px 380px, var(--fest-snow) 55%, transparent 60%);
+  background-size: 360px 440px, 300px 360px, 420px 520px, 380px 400px, 460px 480px;
+  animation: obs-snow 38s linear infinite;
+}
+@keyframes obs-snow {
+  to { background-position: 50px 440px, -40px 360px, 70px 520px, -60px 400px, 30px 480px; }
+}
+
+/* ── Calm and print ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .obs-lights::before, .obs-lights::after { animation: none; opacity: 1; }
+  html.obs-festive::after { display: none; }
+}
+@media (max-width: 560px) {
+  .obs-festive-bar { font-size: 13px; padding-left: 12px; padding-right: 12px; }
+}
+@media print {
+  .obs-festive-top, html.obs-festive::after { display: none !important; }
+}
