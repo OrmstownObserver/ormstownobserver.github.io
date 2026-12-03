@@ -15,17 +15,27 @@
 # If something is wrong, GitHub emails you and the homepage keeps the last good version.
 
 hero:
-  path: /en/council-watch/events-contract-added-spending/
-  sitting: 2026-11-23
-  label_en: Council Watch · Spending
-  label_fr: Conseil municipal · Dépenses
-  image: /images/council-watch-events-contract-added-spending.jpg
-  position: center 40%
-  alt_en: Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.
-  alt_fr: Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025.
-  credit: Stray Dog Media
+  path: /en/community/holiday-events-2026/
+  date: 2026-12-03
+  label_en: Community · Holiday events
+  label_fr: Communauté · Événements des Fêtes
+  image: /images/community-holiday-events-2026.jpg
+  position: center 35%
+  alt_en: Illustration of Ormstown at Christmas, with the Hôtel de ville and the ORMSTOWN water tower wrapped in coloured lights, decorated trees and snow falling.
+  alt_fr: Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe.
+  credit: Illustration, The Ormstown Observer
 
 cards:
+  - path: /en/council-watch/events-contract-added-spending/
+    sitting: 2026-11-23
+    label_en: Council Watch · Spending
+    label_fr: Conseil municipal · Dépenses
+    image: /images/council-watch-events-contract-added-spending.jpg
+    position: center 40%
+    alt_en: Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.
+    alt_fr: Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025.
+    credit: Stray Dog Media
+
   - path: /en/council-watch/november-23-2026/
     sitting: 2026-11-23
     label_en: Council wrap-up · Special sitting
@@ -44,13 +54,3 @@ cards:
     credit: Photo, Cantons-de-l’Est, Wikimedia Commons, CC BY-SA 4.0
     alt_en: A row of white wind turbines on a grassy ridge under a blue sky, seen across a field of wildflowers.
     alt_fr: Une rangée d’éoliennes blanches sur une crête herbeuse sous un ciel bleu, vue de l’autre côté d’un champ de fleurs sauvages.
-
-  - path: /en/council-watch/november-11-2026/
-    sitting: 2026-11-11
-    label_en: Council wrap-up · Special sitting
-    label_fr: Bilan du conseil · Séance extraordinaire
-    image: /images/council-watch-november-11-2026.jpg
-    position: 38% 30%
-    credit: Photo, Stray Dog Media
-    alt_en: Ormstown council members and three fire department officers stand together after the November 11 special sitting, poppies on their lapels.
-    alt_fr: Des membres du conseil d’Ormstown et trois officiers du service incendie réunis après la séance extraordinaire du 11 novembre, coquelicot à la boutonnière.

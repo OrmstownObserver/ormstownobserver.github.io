@@ -2,29 +2,53 @@
   "version": 1,
   "source": "front-page-slots.yml",
   "hero": {
-    "slug": "council-watch-events-contract-added-spending",
-    "path_en": "/en/council-watch/events-contract-added-spending/",
-    "path_fr": "/fr/conseil-municipal/contrat-evenements-depense-ajoutee/",
-    "label_en": "Council Watch · Spending",
-    "label_fr": "Conseil municipal · Dépenses",
-    "hed_en": "Who organizes Ormstown's celebrations, and what it costs",
-    "hed_fr": "Qui organise les fêtes d'Ormstown, et ce que cela coûte",
-    "deck_en": "Merchants, volunteers and local non-profits have long organized the Town’s celebrations. In 2026 the Town also hired an events firm to help plan them. What has been paid so far, and how it was done before.",
-    "deck_fr": "Des commerçants, des bénévoles et des organismes d’ici ont longtemps organisé les fêtes de la Municipalité. En 2026, celle-ci a aussi engagé une firme d’événements pour l’aider à les planifier. Ce qui a été payé jusqu’ici, et comment cela se faisait avant.",
-    "icon": "council",
-    "meta_en": "Sitting of November 23, 2026",
-    "meta_fr": "Séance du 23 novembre 2026",
-    "cta_en": "Read the story →",
-    "cta_fr": "Lire l’article →",
+    "slug": "community-holiday-events-2026",
+    "path_en": "/en/community/holiday-events-2026/",
+    "path_fr": "/fr/communaute/evenements-des-fetes-2026/",
+    "label_en": "Community · Holiday events",
+    "label_fr": "Communauté · Événements des Fêtes",
+    "hed_en": "Christmas markets, concerts and sparkle: holiday events around Ormstown, Dec. 3–27",
+    "hed_fr": "Marchés de Noël, concerts et féerie : les événements des Fêtes autour d’Ormstown, du 3 au 27 décembre",
+    "deck_en": "From Friday’s Noël enchanté on rue Lambton to Santa Claus parades, a Nutcracker, Christmas markets and a pyjama brunch, there are more than a dozen ways to celebrate the season in and around Ormstown. Here is what is on, where and when.",
+    "deck_fr": "Du Noël enchanté de vendredi sur la rue Lambton aux défilés du père Noël, en passant par un Casse-Noisette, des marchés de Noël et un brunch pyjama, il y a plus d’une douzaine de façons de célébrer la saison à Ormstown et aux alentours. Voici ce qui est au programme, où et quand.",
+    "icon": "default",
+    "meta_en": "December 3, 2026",
+    "meta_fr": "3 décembre 2026",
+    "date_published": "2026-12-03",
+    "cta_en": "Read more →",
+    "cta_fr": "Lire la suite →",
     "image": {
-      "src": "/images/council-watch-events-contract-added-spending.jpg",
-      "position": "center 40%",
-      "credit": "Stray Dog Media",
-      "alt_en": "Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.",
-      "alt_fr": "Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025."
+      "src": "/images/community-holiday-events-2026.jpg",
+      "position": "center 35%",
+      "credit": "Illustration, The Ormstown Observer",
+      "alt_en": "Illustration of Ormstown at Christmas, with the Hôtel de ville and the ORMSTOWN water tower wrapped in coloured lights, decorated trees and snow falling.",
+      "alt_fr": "Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe."
     }
   },
   "cards": [
+    {
+      "slug": "council-watch-events-contract-added-spending",
+      "path_en": "/en/council-watch/events-contract-added-spending/",
+      "path_fr": "/fr/conseil-municipal/contrat-evenements-depense-ajoutee/",
+      "label_en": "Council Watch · Spending",
+      "label_fr": "Conseil municipal · Dépenses",
+      "hed_en": "Who organizes Ormstown's celebrations, and what it costs",
+      "hed_fr": "Qui organise les fêtes d'Ormstown, et ce que cela coûte",
+      "deck_en": "Merchants, volunteers and local non-profits have long organized the Town’s celebrations. In 2026 the Town also hired an events firm to help plan them. What has been paid so far, and how it was done before.",
+      "deck_fr": "Des commerçants, des bénévoles et des organismes d’ici ont longtemps organisé les fêtes de la Municipalité. En 2026, celle-ci a aussi engagé une firme d’événements pour l’aider à les planifier. Ce qui a été payé jusqu’ici, et comment cela se faisait avant.",
+      "icon": "council",
+      "meta_en": "Sitting of November 23, 2026",
+      "meta_fr": "Séance du 23 novembre 2026",
+      "cta_en": "Read the story →",
+      "cta_fr": "Lire l’article →",
+      "image": {
+        "src": "/images/council-watch-events-contract-added-spending.jpg",
+        "position": "center 40%",
+        "credit": "Stray Dog Media",
+        "alt_en": "Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.",
+        "alt_fr": "Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025."
+      }
+    },
     {
       "slug": "council-watch-november-23-2026",
       "path_en": "/en/council-watch/november-23-2026/",
@@ -70,29 +94,6 @@
         "credit": "Photo, Cantons-de-l’Est, Wikimedia Commons, CC BY-SA 4.0",
         "alt_en": "A row of white wind turbines on a grassy ridge under a blue sky, seen across a field of wildflowers.",
         "alt_fr": "Une rangée d’éoliennes blanches sur une crête herbeuse sous un ciel bleu, vue de l’autre côté d’un champ de fleurs sauvages."
-      }
-    },
-    {
-      "slug": "council-watch-november-11-2026",
-      "path_en": "/en/council-watch/november-11-2026/",
-      "path_fr": "/fr/conseil-municipal/11-novembre-2026/",
-      "label_en": "Council wrap-up · Special sitting",
-      "label_fr": "Bilan du conseil · Séance extraordinaire",
-      "hed_en": "Urgent sitting on the fires: council presses Québec for more police",
-      "hed_fr": "Séance urgente sur les incendies : le conseil presse Québec d’envoyer plus de policiers",
-      "deck_en": "Mayor credits firefighters with saving the main street · Council unanimously asks Québec for lasting police resources · Neighbouring towns invited to back the call",
-      "deck_fr": "Le maire salue les pompiers qui ont sauvé la rue principale · Le conseil demande à l’unanimité des ressources policières durables à Québec · Les municipalités voisines invitées à appuyer la démarche",
-      "icon": "council",
-      "meta_en": "Sitting of November 11, 2026",
-      "meta_fr": "Séance du 11 novembre 2026",
-      "cta_en": "Read the recap →",
-      "cta_fr": "Lire le compte rendu →",
-      "image": {
-        "src": "/images/council-watch-november-11-2026.jpg",
-        "position": "38% 30%",
-        "credit": "Photo, Stray Dog Media",
-        "alt_en": "Ormstown council members and three fire department officers stand together after the November 11 special sitting, poppies on their lapels.",
-        "alt_fr": "Des membres du conseil d’Ormstown et trois officiers du service incendie réunis après la séance extraordinaire du 11 novembre, coquelicot à la boutonnière."
       }
     }
   ]
