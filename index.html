@@ -173,6 +173,7 @@
      front page picks a subject, not a date. Each card is one link to a page
      dedicated to that topic. */
   .topics { padding: 28px 24px 36px; }
+  .topics[hidden] { display: none; }
   /* Section break: the red O between two double rules, like a newspaper
      dingbat. Replaces the plain border-top. */
   /* Sticky: it pins to the top of the screen while the reader scrolls the
@@ -673,7 +674,11 @@
 <!-- EXPLORE BY TOPIC — hand-authored; front-page.js never touches this zone.
      One card per subject, each leading to a page dedicated to it. Add a card
      only when that page exists, in both languages. -->
-<section class="topics" aria-labelledby="topics-h">
+<!-- HIDDEN for now (editor, 2026-12-03). The whole "What the Observer is watching"
+     zone (What council decides + Files we dug into) stays in the markup so
+     validate.js check 12 keeps working; delete the `hidden` attribute below
+     to bring it back. -->
+<section class="topics" aria-labelledby="topics-h" hidden>
   <div class="obs-break" aria-hidden="true"><img src="/app/favicon.svg" width="30" height="30" alt=""></div>
   <div class="topics-head">
     <h2 id="topics-h"><span data-en>What the Observer is watching</span><span data-fr>Ce que l&rsquo;Observer surveille</span></h2>
