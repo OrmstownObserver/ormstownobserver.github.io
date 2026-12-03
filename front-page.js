@@ -112,6 +112,8 @@
 
     setHrefs(a, s);
     applyBackground(a, s.image);
+    if (s.tone === 'bright') a.setAttribute('data-tone', 'bright');
+    else a.removeAttribute('data-tone');
     setAria(a, s.cta_en || s.hed_en, s.cta_fr || s.hed_fr);
 
     var frag = document.createDocumentFragment();

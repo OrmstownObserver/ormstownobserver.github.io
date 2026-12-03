@@ -11,6 +11,7 @@
 #   image: /images/file.jpg    use a different photo than the default
 #   label_en: Draft bylaw      label above the headline (and label_fr:)
 #   headline_en: …             override the headline (and headline_fr:, deck_en:, deck_fr:)
+#   tone: bright               lead only: lighter blue scrim instead of the black one (for bright, colourful art)
 #
 # If something is wrong, GitHub emails you and the homepage keeps the last good version.
 
@@ -21,6 +22,7 @@ hero:
   label_fr: Communauté · Événements des Fêtes
   image: /images/community-holiday-events-2026.jpg
   position: center 35%
+  tone: bright
   alt_en: Illustration of Ormstown at Christmas, with the Hôtel de ville and the ORMSTOWN water tower wrapped in coloured lights, decorated trees and snow falling.
   alt_fr: Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe.
   credit: Illustration, The Ormstown Observer

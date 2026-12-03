@@ -91,6 +91,16 @@
     position: absolute; inset: 0;
     background: linear-gradient(to top, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 30%, rgba(0,0,0,.12) 60%, rgba(0,0,0,0) 100%);
   }
+  /* A lead with a bright, colourful image (`tone: bright` in front-page-slots.yml):
+     a deep-blue scrim instead of black, lighter and shorter, so the picture
+     keeps its colour and the text still reads. Outranks the phone rule below. */
+  .hero-main[data-tone="bright"] .hero-gradient {
+    background: linear-gradient(to top, rgba(16,26,62,.80) 0%, rgba(16,26,62,.46) 26%, rgba(16,26,62,.10) 48%, rgba(16,26,62,0) 66%);
+  }
+  .hero-main[data-tone="bright"] .hero-content { text-shadow: 0 1px 3px rgba(10,16,44,.7); }
+  .hero-main[data-tone="bright"] .hero-deck { color: rgba(255,255,255,.9); }
+  .hero-main[data-tone="bright"] .hero-eyebrow, .hero-main[data-tone="bright"] .hero-cta { color: #ffe6a8; border-color: #ffe6a8; }
+  .hero-main[data-tone="bright"] .hero-eyebrow { text-shadow: 0 1px 3px rgba(10,16,44,.85); }
   .hero-content {
     position: absolute; bottom: 0; left: 0; right: 0; padding: 26px 24px;
   }
@@ -502,7 +512,7 @@
      both for 10 min (max-age=600); without the pin, a cached old front-page.js
      can pair with a new front-page.json and abort the render, leaving the static
      fallback on screen. Bump the v= whenever front-page.js changes. -->
-<script src="/front-page.js?v=20261022-1" defer></script>
+<script src="/front-page.js?v=20261204-1" defer></script>
 <script src="/bulletin.js?v=20261119-1" defer></script>
 </head>
 <body>

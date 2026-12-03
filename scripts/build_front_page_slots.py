@@ -228,6 +228,12 @@ def build_story(entry, where, legacy, errors):
         "alt_en": entry.get("alt_en") or old.get("alt_en") or (fig["alt"] if fig and fig["src"] == src else s["hed_en"]),
         "alt_fr": entry.get("alt_fr") or old.get("alt_fr") or (fr_fig["alt"] if fr_fig else s["hed_fr"]),
     }
+    tone = entry.get("tone")
+    if tone:
+        if tone != "bright":
+            errors.append(f"{where}: tone `{tone}` should be: bright (or leave the line out)")
+            return None
+        s["tone"] = tone
     return s
 
 
