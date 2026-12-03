@@ -249,6 +249,12 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/rue-church/"/>
   </url>
   <url>
+    <loc>https://ormstownobserver.ca/en/community/holiday-events-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/community/holiday-events-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/communaute/evenements-des-fetes-2026/"/>
+  </url>
+  <url>
     <loc>https://ormstownobserver.ca/en/community/ormstown-fires/</loc>
     <lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/community/ormstown-fires/"/>
@@ -703,6 +709,12 @@
     <lastmod>2026-10-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/bylaws-regulations/conditional-uses-156-2023/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/bylaws-regulations/reglement-usages-conditionnels-156-2023/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/communaute/evenements-des-fetes-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/community/holiday-events-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/communaute/evenements-des-fetes-2026/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/communaute/incendies-ormstown/</loc>
