@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "events": [
     {
       "id": "dahms-juste-ici-2026",
@@ -59,42 +59,25 @@
       "added": "2026-11-30"
     },
     {
-      "id": "ecole-notre-dame-huntingdon-marche-noel-2026",
-      "date": "2026-12-03",
-      "town": "huntingdon",
-      "kind": "market",
-      "title_en": "École Notre-Dame Christmas market",
-      "title_fr": "Marché de Noël de l'école Notre-Dame",
-      "times_en": "3:30 to 6 p.m.",
-      "times_fr": "15 h 30 à 18 h",
-      "place": "École Notre-Dame, 15 rue York, Huntingdon",
-      "place_fr": "École Notre-Dame, 15, rue York, Huntingdon",
-      "text_en": "One of the Christmas markets held in the school service centre's schools this season.",
-      "text_fr": "L'un des marchés de Noël organisés cette saison dans les écoles du centre de services scolaire.",
+      "id": "lba-christmas-village-2026",
+      "date": "2026-12-04",
+      "end": "2026-12-12",
+      "town": "ormstown",
+      "kind": "holiday",
+      "title_en": "LBA Christmas Village at the fairgrounds",
+      "title_fr": "Village de Noël de la LBA au terrain de l'exposition",
+      "times_en": "Dec. 4, 5, 11 and 12, from 5:30 p.m.",
+      "times_fr": "4, 5, 11 et 12 déc., dès 17 h 30",
+      "place": "Ormstown fairgrounds",
+      "place_fr": "Terrain de l'exposition d'Ormstown",
+      "text_en": "The Livestock Breeders Association's lit-up Christmas Village, with a Christmas train, Santa and Mrs. Claus, a mailbox for letters to the North Pole and hot chocolate. Free. On the last evening, warm snacks and Christmas movies in the dining hall.",
+      "text_fr": "Le village de Noël illuminé de la Livestock Breeders Association, avec un train de Noël, le père et la mère Noël, une boîte aux lettres pour le pôle Nord et du chocolat chaud. Gratuit. Le dernier soir, collations chaudes et films de Noël dans la salle à manger.",
       "source": {
-        "label_en": "Centre de services scolaire de la Vallée-des-Tisserands (in French)",
-        "label_fr": "Centre de services scolaire de la Vallée-des-Tisserands",
-        "url": "https://cssvt.gouv.qc.ca/marches-de-noel-dans-nos-milieux-2026/"
+        "label_en": "The Gleaner (Dec. 2)",
+        "label_fr": "The Gleaner (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/lba-christmas-village-lights-up-fairgrounds/"
       },
-      "added": "2026-11-19"
-    },
-    {
-      "id": "guignolee-medias-huntingdon-2026",
-      "date": "2026-12-03",
-      "town": "huntingdon",
-      "kind": "community",
-      "title_en": "La Guignolée des médias",
-      "title_fr": "La Guignolée des médias",
-      "place": "Huntingdon intersection",
-      "place_fr": "Intersection à Huntingdon",
-      "text_en": "Collection for Moisson Sud-Ouest at a Huntingdon intersection; have some change on hand. Time not posted yet.",
-      "text_fr": "Collecte au profit de Moisson Sud-Ouest à une intersection de Huntingdon; prévoyez de la monnaie. Heure pas encore annoncée.",
-      "source": {
-        "label_en": "The Gleaner, \"This & That in Town\" (Nov. 18)",
-        "label_fr": "The Gleaner, « This & That in Town » (18 nov., en anglais)",
-        "url": "https://the-gleaner.com/this-that-in-town-november-18-2026/"
-      },
-      "added": "2026-11-20"
+      "added": "2026-12-04"
     },
     {
       "id": "noel-enchante-2026",
@@ -104,14 +87,16 @@
       "title_en": "\"Noël enchanté\" on rue Lambton",
       "title_fr": "« Noël enchanté » sur la rue Lambton",
       "place": "Rue Lambton, Ormstown",
-      "text_en": "The Town announced the holiday celebration on November 3, calling it a much-requested return. Times and program have not been posted yet.",
-      "text_fr": "La Municipalité a annoncé la fête le 3 novembre, en la présentant comme un retour très demandé. L'horaire et la programmation ne sont pas encore publiés.",
+      "text_en": "The Town's evening on rue Lambton: photos with Santa and the Grinch from 5 to 7 p.m. (bring your letter to Santa), choirs at 7:15 p.m., free hot chocolate and coffee, outdoor fire pits, a lumberjack demonstration, carriage rides and a petting farm. Lambton Street shops will be open; dogs are not allowed on the site.",
+      "text_fr": "Soirée de la Municipalité sur la rue Lambton : photos avec le père Noël et le Grinch de 17 h à 19 h (apportez votre lettre au père Noël), chorales à 19 h 15, chocolat chaud et café gratuits, foyers extérieurs, démonstration de bûcherons, tours de calèche et fermette. Les commerces de la rue Lambton seront ouverts; les chiens ne sont pas admis sur le site.",
       "source": {
-        "label_en": "Town of Ormstown on Facebook (Nov. 3)",
-        "label_fr": "Municipalité d'Ormstown sur Facebook (3 nov.)",
-        "url": "https://www.facebook.com/ormstown"
+        "label_en": "Town of Ormstown, event page (updated Dec. 4, in French)",
+        "label_fr": "Municipalité d'Ormstown, page de l'événement (mise à jour le 4 déc.)",
+        "url": "https://www.ormstown.ca/culture-et-loisirs/evenements/noel-enchante"
       },
-      "added": "2026-11-19"
+      "added": "2026-11-19",
+      "times_en": "4 to 8 p.m.",
+      "times_fr": "16 h à 20 h"
     },
     {
       "id": "jimmy-stratosphere-lgl-2026",
@@ -155,6 +140,26 @@
       "added": "2026-11-19"
     },
     {
+      "id": "ensemble-vocal-gloria-rockburn-2026",
+      "date": "2026-12-06",
+      "town": "hinchinbrooke",
+      "kind": "culture",
+      "title_en": "Christmas concert: L'Ensemble Vocal Gloria",
+      "title_fr": "Concert de Noël : L'Ensemble Vocal Gloria",
+      "times_en": "6 p.m.",
+      "times_fr": "18 h",
+      "place": "Rockburn Presbyterian Church, 2475 Montée Rockburn",
+      "place_fr": "Église presbytérienne de Rockburn, 2475, montée Rockburn",
+      "text_en": "The choir's annual Christmas concert, about 20 singers. No admission charge; a voluntary donation is requested.",
+      "text_fr": "Le concert de Noël annuel de la chorale, une vingtaine de choristes. Entrée gratuite; une contribution volontaire est demandée.",
+      "source": {
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      },
+      "added": "2026-12-04"
+    },
+    {
       "id": "marche-de-noel-ormstown-2026",
       "date": "2026-12-06",
       "town": "ormstown",
@@ -183,14 +188,96 @@
       "title_fr": "Un Noël Rendez-vous Communau-T",
       "place": "Huntingdon Adult Education and Community Centre (HAECC)",
       "place_fr": "Centre d'éducation des adultes et communautaire de Huntingdon (HAECC)",
-      "text_en": "Christmas gathering with a free spaghetti meal. Time not posted yet.",
-      "text_fr": "Rencontre de Noël avec un repas de spaghetti gratuit. Heure pas encore annoncée.",
+      "text_en": "Christmas gathering with a free spaghetti meal and a chance to discover community organizations and services in the region.",
+      "text_fr": "Rencontre de Noël avec un repas de spaghetti gratuit et l'occasion de découvrir des organismes et services communautaires de la région.",
       "source": {
-        "label_en": "The Gleaner, \"This & That in Town\" (Nov. 18)",
-        "label_fr": "The Gleaner, « This & That in Town » (18 nov., en anglais)",
-        "url": "https://the-gleaner.com/this-that-in-town-november-18-2026/"
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
       },
-      "added": "2026-11-20"
+      "added": "2026-11-20",
+      "times_en": "4 to 7 p.m.",
+      "times_fr": "16 h à 19 h"
+    },
+    {
+      "id": "brysonville-schoolhouse-georgetown-2026",
+      "date": "2026-12-12",
+      "town": "howick",
+      "kind": "culture",
+      "title_en": "Brysonville Schoolhouse music night at Georgetown Church",
+      "title_fr": "Soirée musicale Brysonville Schoolhouse à l'église Georgetown",
+      "times_en": "7:30 p.m.",
+      "times_fr": "19 h 30",
+      "place": "Georgetown Church, Howick",
+      "place_fr": "Église Georgetown, Howick",
+      "text_en": "Free admission. Donations of dry and canned goods, presents and household items are collected for local Christmas baskets.",
+      "text_fr": "Entrée gratuite. On recueille des denrées sèches et en conserve, des cadeaux et des articles ménagers pour les paniers de Noël de la région.",
+      "source": {
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      },
+      "added": "2026-12-04"
+    },
+    {
+      "id": "howick-santa-claus-parade-2026",
+      "date": "2026-12-12",
+      "town": "howick",
+      "kind": "holiday",
+      "title_en": "Howick Santa Claus Parade",
+      "title_fr": "Défilé du père Noël de Howick",
+      "times_en": "1 p.m.",
+      "times_fr": "13 h",
+      "place": "Starts at Howick Elementary School",
+      "place_fr": "Départ de l'école primaire de Howick",
+      "text_en": "The annual parade. Scouts and Guides will collect non-perishable food along the route.",
+      "text_fr": "Le défilé annuel. Les scouts et guides recueilleront des denrées non périssables le long du parcours.",
+      "source": {
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      },
+      "added": "2026-12-04"
+    },
+    {
+      "id": "its-a-wonderful-life-rockburn-2026",
+      "date": "2026-12-12",
+      "town": "hinchinbrooke",
+      "kind": "culture",
+      "title_en": "Movie night: It's a Wonderful Life",
+      "title_fr": "Soirée cinéma : It's a Wonderful Life",
+      "times_en": "7 p.m.",
+      "times_fr": "19 h",
+      "place": "Rockburn Village Hall, 2460 Montée Rockburn",
+      "place_fr": "Salle du village de Rockburn, 2460, montée Rockburn",
+      "text_en": "A screening of the holiday classic starring James Stewart and Donna Reed. Free admission; popcorn provided.",
+      "text_fr": "Projection du classique des Fêtes avec James Stewart et Donna Reed (en anglais). Entrée gratuite; maïs soufflé offert.",
+      "source": {
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      },
+      "added": "2026-12-04"
+    },
+    {
+      "id": "village-church-christmas-dinner-ormstown-2026",
+      "date": "2026-12-12",
+      "town": "ormstown",
+      "kind": "community",
+      "title_en": "Free Christmas turkey dinner at The Village Church",
+      "title_fr": "Souper de Noël à la dinde gratuit à The Village Church",
+      "times_en": "5 to 7 p.m.",
+      "times_fr": "17 h à 19 h",
+      "place": "The Village Church, 52 Lambton Street",
+      "place_fr": "The Village Church, 52, rue Lambton",
+      "text_en": "The church's annual turkey dinner. The meal is free and everyone is welcome; takeout is available.",
+      "text_fr": "Le souper à la dinde annuel de l'église. Le repas est gratuit et tout le monde est bienvenu; on peut aussi emporter.",
+      "source": {
+        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
+        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      },
+      "added": "2026-12-04"
     },
     {
       "id": "marche-de-noel-saint-anicet-2026",
