@@ -327,6 +327,12 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/1-juin-2026/"/>
   </url>
   <url>
+    <loc>https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/"/>
+  </url>
+  <url>
     <loc>https://ormstownobserver.ca/en/council-watch/mrc-november-25-2026-preview/</loc>
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/mrc-november-25-2026-preview/"/>
@@ -817,6 +823,12 @@
     <lastmod>2026-10-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/borrowing-172-173-2026/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/emprunts-172-173-2026/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/mrc-25-novembre-2026-apercu/</loc>
