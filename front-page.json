@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T04:30:38.514Z",
+  "generated_at": "2026-12-06T18:10:55.515Z",
   "hero": {
     "slug": "council-watch-october-6-2026",
     "path_en": "/en/council-watch/october-6-2026/",
@@ -102,6 +102,16 @@
   ],
   "latest": [
     {
+      "slug": "council-watch-december-7-2026-preview",
+      "path_en": "/en/council-watch/december-7-2026-preview/",
+      "path_fr": "/fr/conseil-municipal/7-decembre-2026-apercu/",
+      "label_en": "Council Watch",
+      "label_fr": "Conseil municipal",
+      "hed_en": "Council Preview: Dec. 7, 2026",
+      "hed_fr": "Aperçu du conseil : 7 décembre 2026",
+      "date_published": "2026-12-05"
+    },
+    {
       "slug": "council-watch-mrc-november-25-2026-preview",
       "path_en": "/en/council-watch/mrc-november-25-2026-preview/",
       "path_fr": "/fr/conseil-municipal/mrc-25-novembre-2026-apercu/",
@@ -190,16 +200,6 @@
       "hed_en": "Council Meeting Preview: November 2, 2026 — Monday, November 2 · 6:30 p.m.",
       "hed_fr": "Aperçu de la séance du conseil : 2 novembre 2026 — Monday, November 2 · 6:30 p.m.",
       "date_published": "2026-10-30"
-    },
-    {
-      "slug": "bylaws-regulations-contract-management-129-2026",
-      "path_en": "/en/bylaws-regulations/contract-management-129-2026/",
-      "path_fr": "/fr/bylaws-regulations/gestion-contractuelle-129-2026/",
-      "label_en": "Draft bylaw",
-      "label_fr": "Projet de règlement",
-      "hed_en": "New draft bylaw on how Ormstown handles contracts — Draft Bylaw 129-2026",
-      "hed_fr": "Nouveau projet de règlement sur la gestion des contrats à Ormstown — Draft Bylaw 129-2026",
-      "date_published": "2026-10-22"
     }
   ],
   "latest_groups": [
@@ -457,8 +457,19 @@
       "file_fr": "",
       "status_en": "",
       "status_fr": "",
-      "total": 43,
+      "total": 44,
       "items": [
+        {
+          "slug": "council-watch-december-7-2026-preview",
+          "path_en": "/en/council-watch/december-7-2026-preview/",
+          "path_fr": "/fr/conseil-municipal/7-decembre-2026-apercu/",
+          "label_en": "Council Watch",
+          "label_fr": "Conseil municipal",
+          "hed_en": "Council Preview: Dec. 7, 2026",
+          "hed_fr": "Aperçu du conseil : 7 décembre 2026",
+          "date_published": "2026-12-05",
+          "part": null
+        },
         {
           "slug": "council-watch-november-23-2026",
           "path_en": "/en/council-watch/november-23-2026/",
@@ -501,17 +512,6 @@
           "hed_en": "What Ormstown's spending lists show, and the budget update the mayor says is coming",
           "hed_fr": "Ce que montrent les listes de dépenses d'Ormstown, et les suivis budgétaires annoncés par le maire",
           "date_published": "2026-11-05",
-          "part": null
-        },
-        {
-          "slug": "council-watch-november-2-2026",
-          "path_en": "/en/council-watch/november-2-2026/",
-          "path_fr": "/fr/conseil-municipal/2-novembre-2026/",
-          "label_en": "Council Watch",
-          "label_fr": "Conseil municipal",
-          "hed_en": "Council wrap-up: Nov. 2, 2026",
-          "hed_fr": "Bilan du conseil : 2 novembre 2026",
-          "date_published": "2026-11-04",
           "part": null
         }
       ],
