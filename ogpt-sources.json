@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated_at": "2026-12-04T16:17:32.000Z",
- "document_count": 185,
+ "generated_at": "2026-12-07T13:06:45.064Z",
+ "document_count": 186,
  "assistants": {
   "legal": {
    "name_en": "Legal & Regulations",
@@ -520,6 +520,11 @@
        "title": "0. Ordre du jour seance ordinaire 2026 11 02",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/0.-Ordre-du-jour-seance-ordinaire-2026-11-02.pdf"
+      },
+      {
+       "title": "0. Ordre du jour seance ordinaire 2026 12 07",
+       "year": "2026",
+       "url": "https://www.ormstown.ca/wp-content/uploads/0.-Ordre-du-jour-seance-ordinaire-2026-12-07.pdf"
       },
       {
        "title": "000 Avis de convocation 2026 06 15",
