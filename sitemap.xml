@@ -262,7 +262,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -304,9 +304,15 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/en/council-watch/december-7-2026/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/events-contract-added-spending/</loc>
@@ -736,7 +742,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -802,9 +808,15 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026-apercu/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-7-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/7-decembre-2026/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/contrat-evenements-depense-ajoutee/</loc>
