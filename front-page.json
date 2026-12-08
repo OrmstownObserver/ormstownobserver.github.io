@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-06T18:10:55.515Z",
+  "generated_at": "2026-12-08T12:00:35.200Z",
   "hero": {
     "slug": "council-watch-october-6-2026",
     "path_en": "/en/council-watch/october-6-2026/",
@@ -102,6 +102,16 @@
   ],
   "latest": [
     {
+      "slug": "council-watch-december-7-2026",
+      "path_en": "/en/council-watch/december-7-2026/",
+      "path_fr": "/fr/conseil-municipal/7-decembre-2026/",
+      "label_en": "Council Watch",
+      "label_fr": "Conseil municipal",
+      "hed_en": "Council wrap-up: Dec. 7",
+      "hed_fr": "Bilan du conseil : 7 décembre",
+      "date_published": "2026-12-08"
+    },
+    {
       "slug": "council-watch-december-7-2026-preview",
       "path_en": "/en/council-watch/december-7-2026-preview/",
       "path_fr": "/fr/conseil-municipal/7-decembre-2026-apercu/",
@@ -190,16 +200,6 @@
       "hed_en": "A sign, the Charter, and who gets to decide",
       "hed_fr": "Une enseigne, la Charte, et qui doit trancher",
       "date_published": "2026-11-03"
-    },
-    {
-      "slug": "council-watch-november-2-2026-preview",
-      "path_en": "/en/council-watch/november-2-2026-preview/",
-      "path_fr": "/fr/conseil-municipal/2-novembre-2026-apercu/",
-      "label_en": "Council Watch · Preview",
-      "label_fr": "Conseil municipal · Aperçu",
-      "hed_en": "Council Meeting Preview: November 2, 2026 — Monday, November 2 · 6:30 p.m.",
-      "hed_fr": "Aperçu de la séance du conseil : 2 novembre 2026 — Monday, November 2 · 6:30 p.m.",
-      "date_published": "2026-10-30"
     }
   ],
   "latest_groups": [
@@ -457,8 +457,19 @@
       "file_fr": "",
       "status_en": "",
       "status_fr": "",
-      "total": 44,
+      "total": 45,
       "items": [
+        {
+          "slug": "council-watch-december-7-2026",
+          "path_en": "/en/council-watch/december-7-2026/",
+          "path_fr": "/fr/conseil-municipal/7-decembre-2026/",
+          "label_en": "Council Watch",
+          "label_fr": "Conseil municipal",
+          "hed_en": "Council wrap-up: Dec. 7",
+          "hed_fr": "Bilan du conseil : 7 décembre",
+          "date_published": "2026-12-08",
+          "part": null
+        },
         {
           "slug": "council-watch-december-7-2026-preview",
           "path_en": "/en/council-watch/december-7-2026-preview/",
@@ -502,23 +513,23 @@
           "hed_fr": "Éoliennes dans le Haut-Saint-Laurent : où en sont réellement les choses",
           "date_published": "2026-11-16",
           "part": 1
-        },
-        {
-          "slug": "municipal-finances-reading-the-spending-lists-index.html",
-          "path_en": "/en/municipal-finances/reading-the-spending-lists/index.html/",
-          "path_fr": "/fr/finances-municipales/lire-les-listes-de-depenses/index.html/",
-          "label_en": "Council Watch",
-          "label_fr": "Conseil municipal",
-          "hed_en": "What Ormstown's spending lists show, and the budget update the mayor says is coming",
-          "hed_fr": "Ce que montrent les listes de dépenses d'Ormstown, et les suivis budgétaires annoncés par le maire",
-          "date_published": "2026-11-05",
-          "part": null
         }
       ],
       "newest": ""
     }
   ],
   "council": [
+    {
+      "path_en": "/en/council-watch/december-7-2026/",
+      "path_fr": "/fr/conseil-municipal/7-decembre-2026/",
+      "hed_en": "Council wrap-up: Dec. 7",
+      "hed_fr": "Bilan du conseil : 7 décembre",
+      "sitting": "2026-12-07",
+      "sitting_en": "Monday, December 7, 2026",
+      "sitting_fr": "Lundi 7 décembre 2026",
+      "short_en": "Dec 7",
+      "short_fr": "7 déc."
+    },
     {
       "path_en": "/en/council-watch/november-23-2026/",
       "path_fr": "/fr/conseil-municipal/23-novembre-2026/",
@@ -551,17 +562,6 @@
       "sitting_fr": "Lundi 2 novembre 2026",
       "short_en": "Nov 2",
       "short_fr": "2 nov."
-    },
-    {
-      "path_en": "/en/council-watch/october-6-2026/",
-      "path_fr": "/fr/conseil-municipal/6-octobre-2026/",
-      "hed_en": "Council meeting recap | Oct 6 2026",
-      "hed_fr": "Le conseil commande une étude de circulation sur quatre intersections problématiques et reporte le pavage du 3e Rang à 2027",
-      "sitting": "2026-10-06",
-      "sitting_en": "Tuesday, October 6, 2026",
-      "sitting_fr": "Mardi 6 octobre 2026",
-      "short_en": "Oct 6",
-      "short_fr": "6 oct."
     }
   ]
 }
