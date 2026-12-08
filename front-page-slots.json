@@ -2,31 +2,53 @@
   "version": 1,
   "source": "front-page-slots.yml",
   "hero": {
-    "slug": "community-holiday-events-2026",
-    "path_en": "/en/community/holiday-events-2026/",
-    "path_fr": "/fr/communaute/evenements-des-fetes-2026/",
-    "label_en": "Community · Holiday events",
-    "label_fr": "Communauté · Événements des Fêtes",
-    "hed_en": "Christmas markets, concerts and sparkle: holiday events around Ormstown, Dec. 3–27",
-    "hed_fr": "Marchés de Noël, concerts et féerie : les événements des Fêtes autour d’Ormstown, du 3 au 27 décembre",
-    "deck_en": "From Friday’s Noël enchanté on rue Lambton to Santa Claus parades, a Nutcracker, Christmas markets and a pyjama brunch, there are more than a dozen ways to celebrate the season in and around Ormstown. Here is what is on, where and when.",
-    "deck_fr": "Du Noël enchanté de vendredi sur la rue Lambton aux défilés du père Noël, en passant par un Casse-Noisette, des marchés de Noël et un brunch pyjama, il y a plus d’une douzaine de façons de célébrer la saison à Ormstown et aux alentours. Voici ce qui est au programme, où et quand.",
-    "icon": "default",
-    "meta_en": "December 3, 2026",
-    "meta_fr": "3 décembre 2026",
-    "date_published": "2026-12-03",
-    "cta_en": "Read more →",
-    "cta_fr": "Lire la suite →",
+    "slug": "council-watch-december-7-2026",
+    "path_en": "/en/council-watch/december-7-2026/",
+    "path_fr": "/fr/conseil-municipal/7-decembre-2026/",
+    "label_en": "Council wrap-up · Regular sitting",
+    "label_fr": "Bilan du conseil · Séance ordinaire",
+    "hed_en": "Council wrap-up: Dec. 7",
+    "hed_fr": "Bilan du conseil : 7 décembre",
+    "deck_en": "Council authorizes an offer on the garage across from town hall · Pre-emption and spending-delegation bylaws tabled · Budget sitting targeted for Dec. 21",
+    "deck_fr": "Le conseil autorise une offre sur le garage en face de l’hôtel de ville · Règlements sur le droit de préemption et la délégation de dépenser déposés · Séance du budget visée le 21 décembre",
+    "icon": "council",
+    "meta_en": "Sitting of December 7, 2026",
+    "meta_fr": "Séance du 7 décembre 2026",
+    "cta_en": "Read the recap →",
+    "cta_fr": "Lire le compte rendu →",
     "image": {
-      "src": "/images/community-holiday-events-2026.jpg",
-      "position": "center 35%",
-      "credit": "Illustration, The Ormstown Observer",
-      "alt_en": "Illustration of Ormstown at Christmas, with the Hôtel de ville and the ORMSTOWN water tower wrapped in coloured lights, decorated trees and snow falling.",
-      "alt_fr": "Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe."
-    },
-    "tone": "bright"
+      "src": "/images/townhall.jpg",
+      "position": "center 55%",
+      "credit": "Stray Dog Media",
+      "alt_en": "Ormstown town hall.",
+      "alt_fr": "L’hôtel de ville d’Ormstown."
+    }
   },
   "cards": [
+    {
+      "slug": "community-holiday-events-2026",
+      "path_en": "/en/community/holiday-events-2026/",
+      "path_fr": "/fr/communaute/evenements-des-fetes-2026/",
+      "label_en": "Community · Holiday events",
+      "label_fr": "Communauté · Événements des Fêtes",
+      "hed_en": "Christmas markets, concerts and sparkle: holiday events around Ormstown, Dec. 3–27",
+      "hed_fr": "Marchés de Noël, concerts et féerie : les événements des Fêtes autour d’Ormstown, du 3 au 27 décembre",
+      "deck_en": "From Friday’s Noël enchanté on rue Lambton to Santa Claus parades, a Nutcracker, Christmas markets and a pyjama brunch, there are more than a dozen ways to celebrate the season in and around Ormstown. Here is what is on, where and when.",
+      "deck_fr": "Du Noël enchanté de vendredi sur la rue Lambton aux défilés du père Noël, en passant par un Casse-Noisette, des marchés de Noël et un brunch pyjama, il y a plus d’une douzaine de façons de célébrer la saison à Ormstown et aux alentours. Voici ce qui est au programme, où et quand.",
+      "icon": "default",
+      "meta_en": "December 3, 2026",
+      "meta_fr": "3 décembre 2026",
+      "date_published": "2026-12-03",
+      "cta_en": "Read more →",
+      "cta_fr": "Lire la suite →",
+      "image": {
+        "src": "/images/community-holiday-events-2026.jpg",
+        "position": "center 35%",
+        "credit": "Illustration, The Ormstown Observer",
+        "alt_en": "Illustration of Ormstown at Christmas, with the Hôtel de ville and the ORMSTOWN water tower wrapped in coloured lights, decorated trees and snow falling.",
+        "alt_fr": "Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe."
+      }
+    },
     {
       "slug": "council-watch-events-contract-added-spending",
       "path_en": "/en/council-watch/events-contract-added-spending/",
@@ -48,29 +70,6 @@
         "credit": "Stray Dog Media",
         "alt_en": "Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.",
         "alt_fr": "Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025."
-      }
-    },
-    {
-      "slug": "council-watch-november-23-2026",
-      "path_en": "/en/council-watch/november-23-2026/",
-      "path_fr": "/fr/conseil-municipal/23-novembre-2026/",
-      "label_en": "Council wrap-up · Special sitting",
-      "label_fr": "Bilan du conseil · Séance extraordinaire",
-      "hed_en": "Council wrap-up: Nov. 23 special sitting",
-      "hed_fr": "Bilan du conseil : séance extraordinaire du 23 novembre",
-      "deck_en": "Director general suspended with pay · Interim DG named for up to five months · Outside firm hired to investigate and to review the workplace",
-      "deck_fr": "Le directeur général suspendu avec solde · Un DG par intérim nommé pour un maximum de cinq mois · Une firme externe chargée d'une enquête et d'un bilan du climat de travail",
-      "icon": "council",
-      "meta_en": "Sitting of November 23, 2026",
-      "meta_fr": "Séance du 23 novembre 2026",
-      "cta_en": "Read the recap →",
-      "cta_fr": "Lire le compte rendu →",
-      "image": {
-        "src": "/images/townhall.jpg",
-        "position": "center 55%",
-        "credit": "",
-        "alt_en": "Ormstown town hall.",
-        "alt_fr": "L’hôtel de ville d’Ormstown."
       }
     },
     {
