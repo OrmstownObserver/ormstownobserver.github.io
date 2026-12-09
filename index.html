@@ -98,7 +98,7 @@
     background: linear-gradient(to top, rgba(16,26,62,.80) 0%, rgba(16,26,62,.46) 26%, rgba(16,26,62,.10) 48%, rgba(16,26,62,0) 66%);
   }
   .hero-main[data-tone="bright"] .hero-content { text-shadow: 0 1px 3px rgba(10,16,44,.7); }
-  .hero-main[data-tone="bright"] .hero-deck { color: rgba(255,255,255,.9); }
+  .hero-main[data-tone="bright"] .hero-deck { color: #fff; }
   .hero-main[data-tone="bright"] .hero-eyebrow, .hero-main[data-tone="bright"] .hero-cta { color: #ffe6a8; border-color: #ffe6a8; }
   .hero-main[data-tone="bright"] .hero-eyebrow { text-shadow: 0 1px 3px rgba(10,16,44,.85); }
   .hero-content {
@@ -113,8 +113,11 @@
     font-size: clamp(20px, 3vw, 26px); font-weight: 700; line-height: 1.18;
     color: #fff; margin-bottom: 10px;
   }
+  /* The deck carries the story's hooks, so it reads as a second headline:
+     full white, a step larger, semi-bold, with a shadow to lift it off the photo. */
   .hero-deck {
-    font-size: 13px; color: rgba(255,255,255,.74); line-height: 1.58;
+    font-size: clamp(14px, 1.5vw, 16.5px); font-weight: 600; color: #fff; line-height: 1.5;
+    text-shadow: 0 1px 3px rgba(0,0,0,.85);
     display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
   }
   .hero-cta {
