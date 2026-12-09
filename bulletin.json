@@ -1,255 +1,6 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-08",
   "items": [
-    {
-      "id": "paving-nov-2026",
-      "type": "alert",
-      "date": "2026-11-02",
-      "title_en": "Paving work under way: Route 201, the 138/201 intersection and in front of RONA",
-      "title_fr": "Travaux de pavage : route 201, intersection 138/201 et devant le RONA",
-      "text_en": "Work began November 2. The Town's public works crew is paving in front of RONA; Québec's transport ministry (MTMD) is handling the Route 138/201 intersection and Route 201. Expect temporary signs, detours and slowdowns.",
-      "text_fr": "Les travaux ont débuté le 2 novembre. L'équipe des travaux publics de la Municipalité pave devant le RONA; le ministère des Transports et de la Mobilité durable (MTMD) s'occupe de l'intersection des routes 138 et 201 et de la route 201. Prévoyez de la signalisation temporaire, des détours et des ralentissements.",
-      "source": {
-        "label_en": "Town of Ormstown on Facebook",
-        "label_fr": "Municipalité d'Ormstown sur Facebook",
-        "url": "https://www.facebook.com/ormstown"
-      }
-    },
-    {
-      "id": "barrie-auxiliary-bazaar-2026",
-      "type": "event",
-      "date": "2026-11-07",
-      "title_en": "Barrie Memorial Women's Auxiliary bazaar, Saturday at CVR",
-      "title_fr": "Bazar des Dames auxiliaires de l'Hôpital Barrie Memorial, samedi à l'école CVR",
-      "text_en": "9 a.m. to 3 p.m. at Chateauguay Valley Regional. The Auxiliary and the Barrie Memorial Hospital Foundation have pledged $1 million toward a new CT scanner for the hospital.",
-      "text_fr": "De 9 h à 15 h à l'école Chateauguay Valley Regional. Les Dames auxiliaires et la Fondation de l'Hôpital Barrie Memorial se sont engagées à verser 1 million $ pour un nouveau tomodensitomètre à l'hôpital.",
-      "source": {
-        "label_en": "Town of Ormstown on Facebook (post of Nov. 4)",
-        "label_fr": "Municipalité d'Ormstown sur Facebook (publication du 4 nov.)",
-        "url": "https://www.facebook.com/ormstown"
-      }
-    },
-    {
-      "id": "noel-enchante-2026",
-      "type": "event",
-      "date": "2026-12-04",
-      "title_en": "\"Noël enchanté\" returns to rue Lambton on December 4",
-      "title_fr": "« Noël enchanté » sur la rue Lambton le 4 décembre",
-      "text_en": "The Town announced the holiday celebration on November 3, calling it a much-requested return. Times and program have not been posted yet.",
-      "text_fr": "La Municipalité a annoncé la fête le 3 novembre, en la présentant comme un retour très demandé. L'horaire et la programmation ne sont pas encore publiés.",
-      "source": {
-        "label_en": "Town of Ormstown on Facebook (Nov. 3)",
-        "label_fr": "Municipalité d'Ormstown sur Facebook (3 nov.)",
-        "url": "https://www.facebook.com/ormstown"
-      }
-    },
-    {
-      "id": "marche-de-noel-2026",
-      "type": "event",
-      "date": "2026-12-06",
-      "title_en": "Ormstown Christmas Market at the community centre",
-      "title_fr": "Marché de Noël d'Ormstown au centre communautaire",
-      "text_en": "Sunday, December 6, 9 a.m. to 4 p.m. Hosted by the Marché Fermier Huntingdon, the farmers' market for Haut-Saint-Laurent producers.",
-      "text_fr": "Le dimanche 6 décembre, de 9 h à 16 h. Organisé par le Marché Fermier Huntingdon, le marché des producteurs du Haut-Saint-Laurent.",
-      "source": {
-        "label_en": "Facebook event",
-        "label_fr": "Événement Facebook",
-        "url": "https://www.facebook.com/events/2144557009478139/"
-      }
-    },
-    {
-      "id": "mrc-waterways-2026",
-      "type": "notice",
-      "date": "2026-11-04",
-      "title_en": "MRC awards $3.5 million in waterway maintenance, including work in Ormstown",
-      "title_fr": "La MRC accorde 3,5 M$ en entretien de cours d'eau, dont des travaux à Ormstown",
-      "text_en": "Fourteen contracts cover about 76 km of watercourses in seven municipalities, Ormstown among them. The MRC manages the contracts, but each municipality pays for its share. Work is to finish by year-end.",
-      "text_fr": "Quatorze contrats couvrent environ 76 km de cours d'eau dans sept municipalités, dont Ormstown. La MRC gère les contrats, mais chaque municipalité paie sa part. Les travaux doivent se terminer d'ici la fin de l'année.",
-      "source": {
-        "label_en": "The Gleaner (Nov. 4)",
-        "label_fr": "The Gleaner (4 nov., en anglais)",
-        "url": "https://the-gleaner.com/mrc-approves-3-5-million-in-waterway-management-projects/"
-      }
-    },
-    {
-      "id": "6-rue-edward-variance-2026",
-      "type": "notice",
-      "date": "2026-10-06",
-      "title_en": "Minor variance at 6 rue Edward approved",
-      "title_fr": "Dérogation mineure au 6, rue Edward accordée",
-      "text_en": "Council approved the request on October 6: part of the house sits 4.42 m from the front lot line instead of the 5 m the zoning requires.",
-      "text_fr": "Le conseil a accepté la demande le 6 octobre : une partie de la maison se trouve à 4,42 m de la ligne avant au lieu des 5 m exigés par le zonage.",
-      "link": {
-        "label_en": "Our recap",
-        "label_fr": "Notre compte rendu",
-        "url_en": "/en/council-watch/october-6-2026/",
-        "url_fr": "/fr/conseil-municipal/6-octobre-2026/"
-      },
-      "source": {
-        "label_en": "Public notice (PDF, French)",
-        "label_fr": "Avis public (PDF)",
-        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Demande-de-derogation-mineure-octobre-2026_SIGNE.pdf"
-      }
-    },
-    {
-      "id": "mrc-358-2026-heritage-aid",
-      "type": "notice",
-      "date": "2026-09-28",
-      "title_en": "MRC adopts a regional financial aid program for heritage restoration",
-      "title_fr": "La MRC adopte un programme régional d'aide financière à la restauration patrimoniale",
-      "text_en": "The MRC du Haut-Saint-Laurent adopted bylaw 358-2026 on September 16. The notice does not give the program's terms; the MRC answers at 450-264-5411.",
-      "text_fr": "La MRC du Haut-Saint-Laurent a adopté le règlement 358-2026 le 16 septembre. L'avis ne précise pas les modalités du programme; la MRC répond au 450-264-5411.",
-      "source": {
-        "label_en": "Public notice (PDF, French)",
-        "label_fr": "Avis public (PDF)",
-        "url": "https://www.ormstown.ca/wp-content/uploads/Certificat-publication-358-2026_Ormstown_SIGNE.pdf"
-      }
-    },
-    {
-      "id": "clearbrooke-bridge-closure-2026",
-      "type": "alert",
-      "date": "2026-08-17",
-      "until": "2026-11-30",
-      "title_en": "Clearbrooke bridge (3rd Rang) closed to traffic until late November",
-      "title_fr": "Pont Clearbrooke (3e Rang) fermé à la circulation jusqu'à la fin novembre",
-      "text_en": "Québec's transport ministry is rebuilding the bridge, which is fully closed until the end of November. Northbound detour: Rockburn hill, chemin de la Rivière-aux-Outardes, Route 138, then Route 201; southbound: Rockburn hill, chemin Williams/rang des Botreaux, then Route 201.",
-      "text_fr": "Le ministère des Transports et de la Mobilité durable reconstruit le pont, entièrement fermé jusqu'à la fin novembre. Détour vers le nord : côte de Rockburn, chemin de la Rivière-aux-Outardes, route 138, puis route 201; vers le sud : côte de Rockburn, chemin Williams/rang des Botreaux, puis route 201.",
-      "source": {
-        "label_en": "Town of Ormstown, Info-travaux page (updated Nov. 4)",
-        "label_fr": "Municipalité d'Ormstown, page Info-travaux (mise à jour du 4 nov.)",
-        "url": "https://www.ormstown.ca/services/info-travaux"
-      }
-    },
-    {
-      "id": "route-138a-culverts-nov-2026",
-      "type": "alert",
-      "date": "2026-11-04",
-      "until": "2026-11-30",
-      "title_en": "Route 138A: culvert replacements to bring road closures",
-      "title_fr": "Route 138A : le remplacement de ponceaux entraînera des fermetures",
-      "text_en": "The Town's Info-travaux page (updated November 4) says four major culverts on Route 138A still have to be replaced, so road closures are expected. Only local traffic is allowed; follow the posted detour. The work is scheduled to end in late November; closure dates have not been posted.",
-      "text_fr": "La page Info-travaux de la Municipalité (mise à jour le 4 novembre) indique que quatre ponceaux majeurs restent à remplacer sur la route 138A et que des fermetures sont à prévoir. Seule la circulation locale est permise; suivez le détour indiqué. Les travaux doivent se terminer à la fin novembre; les dates de fermeture ne sont pas publiées.",
-      "source": {
-        "label_en": "Town of Ormstown, Info-travaux page (updated Nov. 4)",
-        "label_fr": "Municipalité d'Ormstown, page Info-travaux (mise à jour du 4 nov.)",
-        "url": "https://www.ormstown.ca/services/info-travaux"
-      }
-    },
-    {
-      "id": "intersection-safety-study-2026",
-      "type": "notice",
-      "date": "2026-11-04",
-      "title_en": "Town and Québec's transport ministry to study four busy intersections",
-      "title_fr": "La Municipalité et le ministère des Transports étudient quatre intersections achalandées",
-      "text_en": "On October 6, council hired the firm GBI for a traffic study, at just over $54,772, of Route 138 at Route 201, Route 138 at chemin de la Rivière-aux-Outardes and rue Roy, Route 138A at rue Gale, and rue Gale at rue Church. It will count cars and trucks and look at lane width, traffic flow and pedestrian and cyclist safety. No completion date was given.",
-      "text_fr": "Le 6 octobre, le conseil a retenu la firme GBI pour une étude de circulation d'un peu plus de 54 772 $ portant sur la route 138 à la route 201, la route 138 au chemin de la Rivière-aux-Outardes et à la rue Roy, la route 138A à la rue Gale, et la rue Gale à la rue Church. L'étude comptera les voitures et les camions et examinera la largeur des voies, la fluidité et la sécurité des piétons et des cyclistes. Aucune date de fin n'a été donnée.",
-      "source": {
-        "label_en": "The Gleaner (Nov. 4)",
-        "label_fr": "The Gleaner (4 nov., en anglais)",
-        "url": "https://the-gleaner.com/ormstown-analyzes-main-intersections-for-safety/"
-      }
-    },
-    {
-      "id": "cvhs-verner-klaus-talk-2026",
-      "type": "event",
-      "date": "2026-11-22",
-      "title_en": "Historical society talk on the Verner and Klaus families, November 22 at the Legion",
-      "title_fr": "Conférence de la Société historique sur les familles Verner et Klaus, le 22 novembre à la Légion",
-      "text_en": "\"Revolution, Rebellion and Roots: The Verner and Klaus families\", presented by the Chateauguay Valley Historical Society on Sunday, November 22, 1 to 3 p.m., at the Ormstown Legion, 33 Prince Albert Street. Free, with refreshments.",
-      "text_fr": "« Revolution, Rebellion and Roots: The Verner and Klaus families », présentée par la Société historique de la vallée de la Châteauguay le dimanche 22 novembre, de 13 h à 15 h, à la Légion d'Ormstown, 33, rue Prince-Albert. Gratuit, rafraîchissements servis.",
-      "source": {
-        "label_en": "The Gleaner, \"This & That in Town\" (Nov. 4)",
-        "label_fr": "The Gleaner, « This & That in Town » (4 nov., en anglais)",
-        "url": "https://the-gleaner.com/this-that-in-town-november-4-2026/"
-      }
-    },
-    {
-      "id": "legion-lions-christmas-market-2026",
-      "type": "event",
-      "date": "2026-11-21",
-      "title_en": "Legion and Lions Christmas Market at the rec centre, November 21",
-      "title_fr": "Marché de Noël de la Légion et des Lions au centre récréatif, le 21 novembre",
-      "text_en": "Saturday, November 21, 10 a.m. to 3 p.m., organized by the Ormstown Legion and Lions. Visits with Santa from 11 a.m. to 2:30 p.m.; visitors can bring non-perishable food for the food baskets.",
-      "text_fr": "Le samedi 21 novembre, de 10 h à 15 h, organisé par la Légion et les Lions d'Ormstown. Visite du père Noël de 11 h à 14 h 30; on peut apporter des denrées non périssables pour les paniers de Noël.",
-      "source": {
-        "label_en": "The Gleaner, \"This & That in Town\" (Nov. 4)",
-        "label_fr": "The Gleaner, « This & That in Town » (4 nov., en anglais)",
-        "url": "https://the-gleaner.com/this-that-in-town-november-4-2026/"
-      }
-    },
-    {
-      "id": "3e-rang-paving-nov-2026",
-      "type": "alert",
-      "date": "2026-11-23",
-      "until": "2026-11-25",
-      "title_en": "3rd Rang closed 7 a.m. to 5 p.m. for paving, November 23 to 25",
-      "title_fr": "3e Rang fermé de 7 h à 17 h pour du pavage, du 23 au 25 novembre",
-      "text_en": "The 3rd Rang will be fully closed to traffic, except emergency vehicles, from 7 a.m. to 5 p.m. on each of the three paving days, November 23 to 25; on rainy days the work moves to the next working day. Not all residents are affected at the same time, and a bypass route is planned. If weather delays the work, recycling collection may be postponed.",
-      "text_fr": "Le 3e Rang sera complètement fermé à la circulation, sauf aux véhicules d'urgence, de 7 h à 17 h pendant les trois journées de pavage, du 23 au 25 novembre; en cas de pluie, les travaux sont remis au jour ouvrable suivant. Les résidents ne seront pas tous touchés en même temps, et une voie de contournement est prévue. Si la météo retarde les travaux, la collecte des matières recyclables pourrait être reportée.",
-      "source": {
-        "label_en": "Town of Ormstown, Info-travaux page (updated Nov. 12)",
-        "label_fr": "Municipalité d'Ormstown, page Info-travaux (mise à jour du 12 nov.)",
-        "url": "https://www.ormstown.ca/services/info-travaux"
-      }
-    },
-    {
-      "id": "reglement-129-2026-gestion-contractuelle",
-      "type": "notice",
-      "date": "2026-11-03",
-      "title_en": "Contract management bylaw 129-2026 now in force",
-      "title_fr": "Le Règlement 129-2026 sur la gestion contractuelle est en vigueur",
-      "text_en": "Council adopted bylaw 129-2026 on contract management at its November 2 sitting, and it took effect on November 3, when the public notice was published. It can be consulted at the clerk's office at town hall, 5 rue Gale, during office hours.",
-      "text_fr": "Le conseil a adopté le Règlement 129-2026 sur la gestion contractuelle à sa séance du 2 novembre; il est entré en vigueur le 3 novembre, jour de la publication de l'avis public. On peut le consulter au bureau du greffe, à l'hôtel de ville, 5, rue Gale, pendant les heures d'ouverture.",
-      "source": {
-        "label_en": "Town of Ormstown, public notice (Nov. 3)",
-        "label_fr": "Municipalité d'Ormstown, avis public (3 nov.)",
-        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Adoption-reglement-129-2026_2026-11-03.pdf"
-      }
-    },
-    {
-      "id": "mrc-359-2026-revision-evaluation",
-      "type": "notice",
-      "date": "2026-11-03",
-      "title_en": "MRC regulation 359-2026 sets the fee for requesting a review of a property assessment",
-      "title_fr": "Le règlement 359-2026 de la MRC fixe la somme à verser pour une demande de révision de l'évaluation foncière",
-      "text_en": "The Town has posted the MRC du Haut-Saint-Laurent's notice that it adopted regulation 359-2026, on the amount payable when filing a request for review of a property assessment. The amounts are not given in the posted notice.",
-      "text_fr": "La Municipalité a publié l'avis de la MRC du Haut-Saint-Laurent annonçant l'adoption du règlement 359-2026, concernant la somme payable lors du dépôt d'une demande de révision de l'évaluation foncière. Les montants ne figurent pas dans l'avis publié.",
-      "source": {
-        "label_en": "Town of Ormstown, public notices (Nov. 3)",
-        "label_fr": "Municipalité d'Ormstown, avis publics (3 nov.)",
-        "url": "https://www.ormstown.ca/actualites/avis-publics"
-      }
-    },
-    {
-      "id": "bouffe-additionnelle-paniers-noel-2026",
-      "type": "notice",
-      "date": "2026-11-18",
-      "until": "2026-11-30",
-      "title_en": "Christmas basket registration with La Bouffe Additionnelle closes November 30",
-      "title_fr": "Inscription aux paniers de Noël de La Bouffe Additionnelle jusqu'au 30 novembre",
-      "text_en": "La Bouffe Additionnelle, the Huntingdon food bank, is taking Christmas basket registrations until November 30, online at labouffeadditionnelle.com/noel or by phone at 450-264-2241. The Gleaner's article does not list eligibility criteria or the area served.",
-      "text_fr": "La Bouffe Additionnelle, la banque alimentaire de Huntingdon, reçoit les inscriptions aux paniers de Noël jusqu'au 30 novembre, en ligne à labouffeadditionnelle.com/noel ou par téléphone au 450-264-2241. L'article du Gleaner ne précise ni les critères d'admissibilité ni le territoire desservi.",
-      "source": {
-        "label_en": "The Gleaner (Nov. 18)",
-        "label_fr": "The Gleaner (18 nov., en anglais)",
-        "url": "https://the-gleaner.com/la-bouffe-additionnelle-preps-for-spike-in-christmas-basket-demand/"
-      }
-    },
-    {
-      "id": "nutcracker-cvr-2026",
-      "type": "event",
-      "date": "2026-12-05",
-      "until": "2026-12-06",
-      "title_en": "The Nutcracker at the CVR stage, December 5 and 6",
-      "title_fr": "Casse-Noisette sur la scène de CVR, les 5 et 6 décembre",
-      "text_en": "The Neva Shelton School of Dance presents The Nutcracker, with about 75 performers, on the CVR stage on Saturday, December 5 at 7 p.m. and Sunday, December 6 at 2 p.m. Tickets are sold at the door; prices have not been posted.",
-      "text_fr": "L'école de danse Neva Shelton présente Casse-Noisette, avec environ 75 interprètes, sur la scène de CVR le samedi 5 décembre à 19 h et le dimanche 6 décembre à 14 h. Billets en vente à la porte; les prix ne sont pas publiés.",
-      "source": {
-        "label_en": "The Gleaner (Nov. 18)",
-        "label_fr": "The Gleaner (18 nov., en anglais)",
-        "url": "https://the-gleaner.com/the-nutcracker-returns-to-the-cvr-stage/"
-      }
-    },
     {
       "id": "sq-patrols-lambton-fires-2026",
       "type": "notice",
@@ -262,6 +13,129 @@
         "label_en": "The Gleaner (Nov. 18)",
         "label_fr": "The Gleaner (18 nov., en anglais)",
         "url": "https://the-gleaner.com/police-boost-ormstown-patrols-after-fourth-suspicious-fire/"
+      }
+    },
+    {
+      "id": "clearbrooke-bridge-closure-2026-update",
+      "type": "alert",
+      "date": "2026-08-17",
+      "until": "2026-12-31",
+      "title_en": "Clearbrooke bridge (3rd Rang): work delayed, to wrap up for the season in December and resume in spring",
+      "title_fr": "Pont Clearbrooke (3e Rang) : travaux retardés, interrompus en décembre et repris au printemps",
+      "text_en": "The Town's November 27 update says the bridge work is behind schedule. Whether the bridge reopens over the winter is not stated. Detours: northbound via Rockburn hill, chemin de la Rivière-aux-Outardes, Route 138 and Route 201; southbound via Rockburn hill, chemin Williams/rang des Botreaux and Route 201.",
+      "text_fr": "La mise à jour du 27 novembre de la Municipalité indique que les travaux du pont accusent du retard. On ne précise pas si le pont rouvrira pendant l'hiver. Détours : vers le nord par la côte de Rockburn, le chemin de la Rivière-aux-Outardes, la route 138 et la route 201; vers le sud par la côte de Rockburn, le chemin Williams/rang des Botreaux et la route 201.",
+      "source": {
+        "label_en": "Town of Ormstown, Info-travaux page (updated Nov. 30)",
+        "label_fr": "Municipalité d'Ormstown, page Info-travaux (mise à jour du 30 nov.)",
+        "url": "https://www.ormstown.ca/services/info-travaux"
+      }
+    },
+    {
+      "id": "lower-concession-culvert-dec-2026",
+      "type": "alert",
+      "date": "2026-12-07",
+      "until": "2026-12-21",
+      "title_en": "Lower Concession: temporary culvert repairs done; reopening expected soon",
+      "title_fr": "Rang Lower Concession : réparations temporaires du ponceau terminées; réouverture prévue sous peu",
+      "text_en": "The mayor said at the December 7 sitting that the transport ministry, which owns the culvert, has made temporary repairs and that the road should reopen in the coming days, once products injected to strengthen it have set. No date was given; the Town says it will post details.",
+      "text_fr": "Le maire a indiqué à la séance du 7 décembre que le ministère des Transports, propriétaire du ponceau, a effectué des réparations temporaires et que le rang devrait rouvrir dans les prochains jours, une fois que les produits injectés pour le renforcer auront pris. Aucune date n'a été donnée; la Municipalité dit qu'elle publiera les détails.",
+      "link": {
+        "label_en": "Our Dec. 7 council wrap-up",
+        "label_fr": "Notre bilan du conseil du 7 décembre",
+        "url_en": "/en/council-watch/december-7-2026/",
+        "url_fr": "/fr/conseil-municipal/7-decembre-2026/"
+      }
+    },
+    {
+      "id": "lba-christmas-village-2026",
+      "type": "event",
+      "date": "2026-12-11",
+      "until": "2026-12-12",
+      "title_en": "LBA Christmas Village at the Ormstown fairgrounds, December 11 and 12",
+      "title_fr": "Village de Noël de LBA au terrain de l'exposition d'Ormstown, les 11 et 12 décembre",
+      "text_en": "Friday and Saturday, 5:30 to 9 p.m., at the fairgrounds, 1 rue McBain. The second of two weekends.",
+      "text_fr": "Vendredi et samedi, de 17 h 30 à 21 h, au terrain de l'exposition, 1, rue McBain. Le deuxième de deux week-ends.",
+      "source": {
+        "label_en": "Facebook event",
+        "label_fr": "Événement Facebook",
+        "url": "https://www.facebook.com/events/2808557652873558/"
+      }
+    },
+    {
+      "id": "village-church-christmas-dinner-2026",
+      "type": "event",
+      "date": "2026-12-12",
+      "title_en": "Free Christmas turkey dinner at the Village Church, Saturday, December 12",
+      "title_fr": "Souper de Noël à la dinde gratuit à l'église Village Church, samedi 12 décembre",
+      "text_en": "5 to 7 p.m. Free; takeout available.",
+      "text_fr": "De 17 h à 19 h. Gratuit; repas à emporter offerts.",
+      "source": {
+        "label_en": "The Gleaner, This & That in Town (Dec. 2)",
+        "label_fr": "The Gleaner, This & That in Town (2 déc.)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
+      }
+    },
+    {
+      "id": "stew-alice-christmas-concert-2026",
+      "type": "event",
+      "date": "2026-12-19",
+      "title_en": "Stew & Alice Christmas concert at the Village Church, December 19",
+      "title_fr": "Concert de Noël de Stew & Alice à l'église Village Church, le 19 décembre",
+      "text_en": "A benefit concert; proceeds go to La Bouffe Additionnelle, the local food bank.",
+      "text_fr": "Un concert-bénéfice; les profits vont à La Bouffe Additionnelle, la banque alimentaire locale.",
+      "source": {
+        "label_en": "Facebook event",
+        "label_fr": "Événement Facebook",
+        "url": "https://www.facebook.com/events/1623152659133962/"
+      }
+    },
+    {
+      "id": "budget-sitting-2027",
+      "type": "event",
+      "date": "2026-12-21",
+      "title_en": "2027 budget sitting targeted for Monday, December 21 (date to be confirmed)",
+      "title_fr": "Séance du budget 2027 visée le lundi 21 décembre (date à confirmer)",
+      "text_en": "Council will present the 2027 budget and set tax rates at a special sitting. The mayor gave December 21 as the target date on December 7 and asked residents to watch the Town's communications for confirmation.",
+      "text_fr": "Le conseil présentera le budget 2027 et fixera les taux de taxe lors d'une séance extraordinaire. Le maire a donné le 21 décembre comme date visée le 7 décembre et invité les citoyens à surveiller les communications de la Municipalité pour la confirmation.",
+      "link": {
+        "label_en": "Our Dec. 7 council wrap-up",
+        "label_fr": "Notre bilan du conseil du 7 décembre",
+        "url_en": "/en/council-watch/december-7-2026/",
+        "url_fr": "/fr/conseil-municipal/7-decembre-2026/"
+      }
+    },
+    {
+      "id": "christmas-tree-pilot-2026",
+      "type": "notice",
+      "date": "2026-12-07",
+      "title_en": "Pilot project: natural Christmas trees to be collected for animals",
+      "title_fr": "Projet pilote : les sapins de Noël naturels récupérés pour des animaux",
+      "text_en": "Council approved a pilot project on December 7 to collect natural Christmas trees for animal welfare at a zoo such as Parc Safari, or another interested organization. Dates and how to drop off a tree have not been announced.",
+      "text_fr": "Le conseil a approuvé le 7 décembre un projet pilote pour récupérer les sapins de Noël naturels au profit du bien-être animal dans un établissement zoologique comme le Parc Safari, ou un autre organisme intéressé. Les dates et la façon de déposer un sapin n'ont pas été annoncées.",
+      "link": {
+        "label_en": "Our Dec. 7 council wrap-up",
+        "label_fr": "Notre bilan du conseil du 7 décembre",
+        "url_en": "/en/council-watch/december-7-2026/",
+        "url_fr": "/fr/conseil-municipal/7-decembre-2026/"
+      },
+      "source": {
+        "label_en": "Town of Ormstown, agenda of the Dec. 7 sitting (item 7.1)",
+        "label_fr": "Municipalité d'Ormstown, ordre du jour de la séance du 7 déc. (point 7.1)",
+        "url": "https://www.ormstown.ca/wp-content/uploads/0.-Ordre-du-jour-seance-ordinaire-2026-12-07.pdf"
+      }
+    },
+    {
+      "id": "winter-parking-ban-2026",
+      "type": "notice",
+      "date": "2026-11-15",
+      "title_en": "Overnight street parking banned midnight to 6 a.m. until May 15",
+      "title_fr": "Stationnement de nuit interdit dans les rues de minuit à 6 h jusqu'au 15 mai",
+      "text_en": "For snow removal, parking or stopping on town streets is prohibited between midnight and 6 a.m. from November 15 to May 15.",
+      "text_fr": "Pour le déneigement, il est interdit de stationner ou de s'immobiliser dans les rues de la municipalité entre minuit et 6 h, du 15 novembre au 15 mai.",
+      "source": {
+        "label_en": "Town of Ormstown, Info-travaux page (updated Nov. 30)",
+        "label_fr": "Municipalité d'Ormstown, page Info-travaux (mise à jour du 30 nov.)",
+        "url": "https://www.ormstown.ca/services/info-travaux"
       }
     }
   ]
