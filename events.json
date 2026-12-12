@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "events": [
     {
       "id": "mrc-ornament-silent-auction-2026",
@@ -40,26 +40,6 @@
         "url": "https://the-gleaner.com/lba-christmas-village-lights-up-fairgrounds/"
       },
       "added": "2026-12-04"
-    },
-    {
-      "id": "rendez-vous-communau-t-christmas-2026",
-      "date": "2026-12-10",
-      "town": "huntingdon",
-      "kind": "community",
-      "title_en": "A Rendez-vous Communau-T Christmas",
-      "title_fr": "Un Noël Rendez-vous Communau-T",
-      "place": "Huntingdon Adult Education and Community Centre (HAECC)",
-      "place_fr": "Centre d'éducation des adultes et communautaire de Huntingdon (HAECC)",
-      "text_en": "Christmas gathering with a free spaghetti meal and a chance to discover community organizations and services in the region.",
-      "text_fr": "Rencontre de Noël avec un repas de spaghetti gratuit et l'occasion de découvrir des organismes et services communautaires de la région.",
-      "source": {
-        "label_en": "The Gleaner, \"This & That in Town\" (Dec. 2)",
-        "label_fr": "The Gleaner, « This & That in Town » (2 déc., en anglais)",
-        "url": "https://the-gleaner.com/this-that-in-town-december-2-2026/"
-      },
-      "added": "2026-11-20",
-      "times_en": "4 to 7 p.m.",
-      "times_fr": "16 h à 19 h"
     },
     {
       "id": "brysonville-schoolhouse-georgetown-2026",
