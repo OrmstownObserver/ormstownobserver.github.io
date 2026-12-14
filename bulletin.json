@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "mrc-hsl-holiday-bus-closures-2026-2027",
+      "type": "notice",
+      "date": "2026-12-10",
+      "until": "2027-01-01",
+      "title_en": "No MRC buses December 24, 25 or January 1",
+      "title_fr": "Pas d’autobus de la MRC les 24 et 25 décembre ni le 1er janvier",
+      "text_en": "The MRC du Haut-Saint-Laurent’s regular bus routes will not run on Thursday, December 24, or Friday, December 25, 2026, or on Friday, January 1, 2027. Check the MRC’s bus schedules before you travel.",
+      "text_fr": "Les autobus des lignes régulières de la MRC du Haut-Saint-Laurent ne circuleront pas les jeudi 24 et vendredi 25 décembre 2026, ni le vendredi 1er janvier 2027. Consultez les horaires de la MRC avant de vous déplacer.",
+      "source": {
+        "label_en": "MRC holiday bus notice and schedules",
+        "label_fr": "Avis des Fêtes et horaires d’autobus de la MRC",
+        "url": "https://mrchsl.com/autobus"
+      }
+    },
     {
       "id": "sq-patrols-lambton-fires-2026",
       "type": "notice",
