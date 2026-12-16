@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated_at": "2026-12-15T10:31:07.717Z",
- "document_count": 186,
+ "generated_at": "2026-12-16T17:09:45.303Z",
+ "document_count": 188,
  "assistants": {
   "legal": {
    "name_en": "Legal & Regulations",
@@ -84,6 +84,11 @@
        "title": "129 2026 RGC",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/129-2026_RGC.pdf"
+      },
+      {
+       "title": "2. ODJ SE Reglements 21 decembre 2026 19H",
+       "year": "2026",
+       "url": "https://www.ormstown.ca/wp-content/uploads/2.-ODJ_SE_Reglements_21-decembre-2026_19H.pdf"
       },
       {
        "title": "Ajout Regl. 173 2026.1",
@@ -700,6 +705,11 @@
        "title": "AVIS Seance extraordinaire 2026 11 11 Signe",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Seance-extraordinaire-2026-11-11_Signe.pdf"
+      },
+      {
+       "title": "AVIS Seance extraordinaire Budget 21 decembre 2026",
+       "year": "2026",
+       "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Seance-extraordinaire-Budget_21-decembre-2026.pdf"
       },
       {
        "title": "PV 2026 03 02 pour site web",
