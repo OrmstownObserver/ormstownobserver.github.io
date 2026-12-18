@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated_at": "2026-12-17T12:04:02.880Z",
- "document_count": 188,
+ "generated_at": "2026-12-18T16:51:17.671Z",
+ "document_count": 190,
  "assistants": {
   "legal": {
    "name_en": "Legal & Regulations",
@@ -274,6 +274,11 @@
        "title": "Avis de promulgation 2 2026 regie interne conseil pour site web",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/Avis-de-promulgation-2-2026-regie-interne-conseil-pour-site-web.pdf"
+      },
+      {
+       "title": "AVIS Promulgation R. 149.1 2026",
+       "year": "2026",
+       "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Promulgation-R.-149.1-2026.pdf"
       },
       {
        "title": "Avis public Appel de candidatures CCU 2026",
@@ -652,6 +657,11 @@
      "type": "minutes",
      "documents": [
       {
+       "title": "AVIS Adoption calendrier municipal 2027",
+       "year": "2027",
+       "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Adoption-calendrier-municipal-2027.pdf"
+      },
+      {
        "title": "10. PV 2026 10 06",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/10.-PV_2026-10-06.pdf"
@@ -1015,6 +1025,11 @@
        "title": "Avis de promulgation 2 2026 regie interne conseil pour site web",
        "year": "2026",
        "url": "https://www.ormstown.ca/wp-content/uploads/Avis-de-promulgation-2-2026-regie-interne-conseil-pour-site-web.pdf"
+      },
+      {
+       "title": "AVIS Promulgation R. 149.1 2026",
+       "year": "2026",
+       "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Promulgation-R.-149.1-2026.pdf"
       },
       {
        "title": "Avis public Appel de candidatures CCU 2026",
