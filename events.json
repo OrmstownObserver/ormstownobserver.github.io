@@ -1,21 +1,4 @@
 {
-  "updated": "2026-12-14",
-  "events": [
-    {
-      "id": "mrc-conseil-regional-decembre-2026",
-      "date": "2026-12-16",
-      "town": "huntingdon",
-      "kind": "civic",
-      "title_en": "MRC du Haut-Saint-Laurent regional council: regular sitting",
-      "title_fr": "Conseil régional de la MRC du Haut-Saint-Laurent : séance régulière",
-      "text_en": "Regular public sitting of the regional council, made up of the mayors of the 13 municipalities. The MRC lists it under Huntingdon; time and room not posted.",
-      "text_fr": "Séance régulière publique du Conseil régional, formé des maires et mairesses des 13 municipalités. La MRC l'inscrit à Huntingdon; heure et salle non précisées.",
-      "source": {
-        "label_en": "MRC du Haut-Saint-Laurent, events page (in French)",
-        "label_fr": "MRC du Haut-Saint-Laurent, page des événements",
-        "url": "https://www.mrchsl.com/evenement/src-dec-2026"
-      },
-      "added": "2026-11-30"
-    }
-  ]
+  "updated": "2026-12-18",
+  "events": []
 }
