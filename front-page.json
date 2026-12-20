@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08T12:00:35.200Z",
+  "generated_at": "2026-12-20T03:55:55.892Z",
   "hero": {
     "slug": "council-watch-october-6-2026",
     "path_en": "/en/council-watch/october-6-2026/",
@@ -102,6 +102,16 @@
   ],
   "latest": [
     {
+      "slug": "council-watch-december-21-2026-preview",
+      "path_en": "/en/council-watch/december-21-2026-preview/",
+      "path_fr": "/fr/conseil-municipal/21-decembre-2026-apercu/",
+      "label_en": "Council Watch",
+      "label_fr": "Conseil municipal",
+      "hed_en": "Budget preview: what Ormstown decides on Dec. 21, in charts",
+      "hed_fr": "Aperçu du budget : ce qu’Ormstown décide le 21 décembre, en graphiques",
+      "date_published": "2026-12-19"
+    },
+    {
       "slug": "council-watch-december-7-2026",
       "path_en": "/en/council-watch/december-7-2026/",
       "path_fr": "/fr/conseil-municipal/7-decembre-2026/",
@@ -190,16 +200,6 @@
       "hed_en": "Council wrap-up: Nov. 2, 2026",
       "hed_fr": "Bilan du conseil : 2 novembre 2026",
       "date_published": "2026-11-04"
-    },
-    {
-      "slug": "editorials-sign-charter-2026",
-      "path_en": "/en/editorials/sign-charter-2026/",
-      "path_fr": "/fr/editoriaux/enseigne-charte-2026/",
-      "label_en": "Editorial",
-      "label_fr": "Éditorial",
-      "hed_en": "A sign, the Charter, and who gets to decide",
-      "hed_fr": "Une enseigne, la Charte, et qui doit trancher",
-      "date_published": "2026-11-03"
     }
   ],
   "latest_groups": [
@@ -457,8 +457,19 @@
       "file_fr": "",
       "status_en": "",
       "status_fr": "",
-      "total": 45,
+      "total": 46,
       "items": [
+        {
+          "slug": "council-watch-december-21-2026-preview",
+          "path_en": "/en/council-watch/december-21-2026-preview/",
+          "path_fr": "/fr/conseil-municipal/21-decembre-2026-apercu/",
+          "label_en": "Council Watch",
+          "label_fr": "Conseil municipal",
+          "hed_en": "Budget preview: what Ormstown decides on Dec. 21, in charts",
+          "hed_fr": "Aperçu du budget : ce qu’Ormstown décide le 21 décembre, en graphiques",
+          "date_published": "2026-12-19",
+          "part": null
+        },
         {
           "slug": "council-watch-december-7-2026",
           "path_en": "/en/council-watch/december-7-2026/",
@@ -502,17 +513,6 @@
           "hed_fr": "Qui organise les fêtes d'Ormstown, et ce que cela coûte",
           "date_published": "2026-11-23",
           "part": null
-        },
-        {
-          "slug": "wind-energy-hsl",
-          "path_en": "/en/wind-energy-hsl/",
-          "path_fr": "/fr/eolien-haut-saint-laurent/",
-          "label_en": "Investigation",
-          "label_fr": "Enquête",
-          "hed_en": "Wind turbines in the Haut-Saint-Laurent: where things actually stand",
-          "hed_fr": "Éoliennes dans le Haut-Saint-Laurent : où en sont réellement les choses",
-          "date_published": "2026-11-16",
-          "part": 1
         }
       ],
       "newest": ""
