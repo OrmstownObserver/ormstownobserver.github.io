@@ -262,7 +262,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -301,6 +301,12 @@
     <lastmod>2026-10-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/council-asks-quebec-to-ban-trucks/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/demande-interdire-camions-trois-rues/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/en/council-watch/december-21-2026-preview/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026-preview/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026-apercu/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/</loc>
@@ -742,7 +748,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -775,6 +781,12 @@
     <lastmod>2026-11-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/november-2-2026/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/2-novembre-2026/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026-apercu/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026-preview/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026-apercu/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/23-novembre-2026/</loc>
