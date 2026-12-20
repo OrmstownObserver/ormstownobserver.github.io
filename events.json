@@ -1,4 +1,122 @@
 {
-  "updated": "2026-12-18",
-  "events": []
+  "updated": "2026-12-19",
+  "events": [
+    {
+      "id": "huntingdon-patinage-libre-hiver-2026-2027",
+      "date": "2026-12-20",
+      "end": "2027-01-31",
+      "town": "huntingdon",
+      "kind": "sport",
+      "times_en": "Until Dec. 23 and Jan. 4–31: Tue. 4–5:30 p.m., Wed. and Fri. 11:30 a.m.–1 p.m., Sat. 7–8:30 p.m., Sun. noon–1:30 p.m. Holidays: 2–4 p.m. on Dec. 27, 28, 29, 30 and Jan. 2, 3.",
+      "times_fr": "Jusqu'au 23 déc. et du 4 au 31 janv. : mar. 16 h à 17 h 30, mer. et ven. 11 h 30 à 13 h, sam. 19 h à 20 h 30, dim. midi à 13 h 30. Fêtes : 14 h à 16 h les 27, 28, 29 et 30 déc. et les 2 et 3 janv.",
+      "place": "Huntingdon arena, 1565 Fairview Road",
+      "place_fr": "Aréna de Huntingdon, 1565, chemin Fairview",
+      "title_en": "Free skating at the Huntingdon arena",
+      "title_fr": "Patinage libre gratuit à l'aréna de Huntingdon",
+      "text_en": "Free public skating hours at the Huntingdon arena, with a special schedule over the holidays.",
+      "text_fr": "Heures de patinage libre gratuit à l'aréna de Huntingdon, avec un horaire spécial pendant les Fêtes.",
+      "source": {
+        "label_en": "The Gleaner, This & That in Town (Dec. 16, 2026)",
+        "label_fr": "The Gleaner, This & That in Town (16 déc. 2026, en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-16-2026/"
+      },
+      "added": "2026-12-19"
+    },
+    {
+      "id": "ormstown-seance-budget-2027",
+      "date": "2026-12-21",
+      "town": "ormstown",
+      "kind": "civic",
+      "times_en": "6 p.m.",
+      "times_fr": "18 h",
+      "place": "Town hall, 5 rue Gale",
+      "place_fr": "Hôtel de ville, 5, rue Gale",
+      "title_en": "Ormstown council: special sitting on the 2027 budget",
+      "title_fr": "Conseil d'Ormstown : séance extraordinaire sur le budget 2027",
+      "text_en": "Council adopts the 2027 budget and the 2027–2029 capital plan. Discussion and questions at this sitting are limited to the budget.",
+      "text_fr": "Le conseil adopte le budget 2027 et le programme triennal d'immobilisations 2027-2029. Les délibérations et la période de questions portent exclusivement sur le budget.",
+      "source": {
+        "label_en": "Town of Ormstown, public notice (in French)",
+        "label_fr": "Municipalité d'Ormstown, avis public",
+        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Seance-extraordinaire-Budget_21-decembre-2026.pdf"
+      },
+      "added": "2026-12-19"
+    },
+    {
+      "id": "ormstown-seance-reglements-21-decembre-2026",
+      "date": "2026-12-21",
+      "town": "ormstown",
+      "kind": "civic",
+      "times_en": "7 p.m.",
+      "times_fr": "19 h",
+      "place": "Town hall, 5 rue Gale",
+      "place_fr": "Hôtel de ville, 5, rue Gale",
+      "title_en": "Ormstown council: special sitting on the 2027 tax-rate bylaw",
+      "title_fr": "Conseil d'Ormstown : séance extraordinaire sur le règlement de taxation 2027",
+      "text_en": "Items include the 2027 tax-rate bylaw (1-2027), bylaw 6-2026 on the working fund, a notice of motion and draft for borrowing bylaw 177-2027, and a question period.",
+      "text_fr": "Au programme notamment : le règlement de taxation 2027 (1-2027), le règlement 6-2026 sur le fonds de roulement, un avis de motion et un projet de règlement d'emprunt 177-2027, et une période de questions.",
+      "source": {
+        "label_en": "Town of Ormstown, agenda (in French)",
+        "label_fr": "Municipalité d'Ormstown, ordre du jour",
+        "url": "https://www.ormstown.ca/wp-content/uploads/2.-ODJ_SE_Reglements_21-decembre-2026_19H.pdf"
+      },
+      "added": "2026-12-19"
+    },
+    {
+      "id": "sainte-barbe-conseil-janvier-2027",
+      "date": "2027-01-05",
+      "town": "sainte-barbe",
+      "kind": "civic",
+      "times_en": "7 p.m.",
+      "times_fr": "19 h",
+      "title_en": "Sainte-Barbe council: regular sitting",
+      "title_fr": "Conseil de Sainte-Barbe : séance ordinaire",
+      "text_en": "First regular council sitting of 2027. The notice does not name the room.",
+      "text_fr": "Première séance ordinaire du conseil en 2027. L'avis ne précise pas la salle.",
+      "source": {
+        "label_en": "Municipality of Sainte-Barbe, public notice of the 2027 sittings (Dec. 2, 2026, in French)",
+        "label_fr": "Municipalité de Sainte-Barbe, avis public du calendrier des séances 2027 (2 déc. 2026)",
+        "url": "https://www.ste-barbe.com/wp-content/uploads/2026/12/AVIS-PUB-calendrier-des-seances-2027.pdf"
+      },
+      "added": "2026-12-19"
+    },
+    {
+      "id": "franklin-carnaval-hiver-2027",
+      "date": "2027-01-16",
+      "town": "franklin",
+      "kind": "community",
+      "times_en": "10 a.m. to 4 p.m.",
+      "times_fr": "10 h à 16 h",
+      "place": "2155 Grimshaw Road",
+      "place_fr": "2155, chemin Grimshaw",
+      "title_en": "Franklin winter carnival",
+      "title_fr": "Carnaval d'hiver de Franklin",
+      "text_en": "The annual Franklin winter carnival.",
+      "text_fr": "Le carnaval d'hiver annuel de Franklin.",
+      "source": {
+        "label_en": "The Gleaner, This & That in Town (Dec. 16, 2026)",
+        "label_fr": "The Gleaner, This & That in Town (16 déc. 2026, en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-16-2026/"
+      },
+      "added": "2026-12-19"
+    },
+    {
+      "id": "adds-huntingdon-45-ans",
+      "date": "2027-01-22",
+      "town": "huntingdon",
+      "kind": "community",
+      "times_en": "5 p.m.",
+      "times_fr": "17 h",
+      "title_en": "ADDS Huntingdon: 45th anniversary",
+      "title_fr": "ADDS Huntingdon : 45e anniversaire",
+      "text_en": "ADDS Huntingdon celebrates 45 years of defending social rights in the community. Tickets are $20 per person, at the office, 163 Chateauguay Street.",
+      "text_fr": "L'ADDS Huntingdon célèbre 45 ans de défense des droits sociaux dans la communauté. Billets à 20 $ par personne, au bureau, 163, rue Chateauguay.",
+      "source": {
+        "label_en": "The Gleaner, This & That in Town (Dec. 16, 2026)",
+        "label_fr": "The Gleaner, This & That in Town (16 déc. 2026, en anglais)",
+        "url": "https://the-gleaner.com/this-that-in-town-december-16-2026/"
+      },
+      "added": "2026-12-19"
+    }
+  ]
 }

@@ -33,7 +33,8 @@
     // Other municipalities' and organizers' own sites. Add a host only once
     // an event's source on it has been read (and give the date added).
     'cssvt.gouv.qc.ca', 'www.cssvt.gouv.qc.ca',   // school service centre, 2026-11-19
-    'www.marchefermierhuntingdon.ca', 'marchefermierhuntingdon.ca'
+    'www.marchefermierhuntingdon.ca', 'marchefermierhuntingdon.ca',
+    'www.ste-barbe.com', 'ste-barbe.com'           // Sainte-Barbe, 2026-12-19
   ];
 
   var TOWNS = {
