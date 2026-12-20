@@ -440,6 +440,229 @@
     },
     {
       "type": "section",
+      "hed_en": "What the Municipality alleges, paragraph by paragraph",
+      "hed_fr": "Ce que la Municipalité allègue, paragraphe par paragraphe",
+      "blocks": [
+        {
+          "type": "p",
+          "text_en": "These are the Municipality's allegations as pleaded in its application of July 3, 2026, summarized in plain language with the paragraph number. **They are allegations, not findings.** The defence disputes each of them; its answer is in the contestation (Item 2).",
+          "text_fr": "Voici les allégations de la Municipalité telles qu'elles figurent à sa demande du 3 juillet 2026, résumées en langage clair avec le numéro de paragraphe. **Ce sont des allégations, non des constats.** La défense les conteste toutes; sa réponse se trouve dans la contestation (Item 2)."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text_en": "**¶7 — General.** That since the settlement the publisher has continued to publish, on the Facebook page and the Observer site, information that is inaccurate, incomplete, misleading and defamatory toward the Municipality, its representatives and employees.",
+              "text_fr": "**¶7 — En général.** Que depuis le règlement, l'éditeur a continué de diffuser, sur la page Facebook et le site de l'Observer, des informations inexactes, incomplètes, trompeuses et diffamatoires envers la Municipalité, ses représentants et ses employés."
+            },
+            {
+              "text_en": "**¶8–9 — The May 27, 2026 post (R-3).** A Facebook post addressed to the director general and the communications adviser, which the application quotes as « Commencez à montrer du respect pour vos électeurs non français ». The Municipality says it implies they discriminate against and disregard English-speaking residents.",
+              "text_fr": "**¶8–9 — La publication du 27 mai 2026 (R-3).** Une publication Facebook adressée au directeur général et à la conseillère en communication, que la demande cite ainsi : « Commencez à montrer du respect pour vos électeurs non français ». La Municipalité soutient qu'elle laisse entendre qu'ils font preuve de discrimination et de manque de considération envers les citoyens anglophones."
+            },
+            {
+              "text_en": "**¶10–11 — The June 7, 2026 cover photo (R-4).** A Facebook cover image stating that the Observer has no affiliation with the Municipality and « publishes better information ». The Municipality says it suggests the Observer is more reliable than the Municipality and lends its posts particular credibility.",
+              "text_fr": "**¶10–11 — La photo de couverture du 7 juin 2026 (R-4).** Une image de couverture Facebook indiquant que l'Observer n'a aucune affiliation avec la Municipalité et « publie de meilleures informations ». La Municipalité soutient qu'elle laisse entendre que l'Observer est plus fiable qu'elle et confère une crédibilité particulière à ses publications."
+            },
+            {
+              "text_en": "**¶12 — Two Bell tower articles, June 8 and 9, 2026 (R-5).** The Municipality says they were defamatory or false in presenting: (a) the June 10 meeting with Bell Mobilité as a public sitting whose rules were not followed; (b) the director general and mayor as having deliberately misled the public; (c) the project as illegal under the *Loi sur l'aménagement et l'urbanisme*; (d) the Municipality as hiding information because of a lot-number error it calls a clerical transposition of two digits; and (e) all of this as well founded.",
+              "text_fr": "**¶12 — Deux articles sur la tour Bell, 8 et 9 juin 2026 (R-5).** La Municipalité soutient qu'ils étaient diffamatoires ou faux en présentant : a) la rencontre du 10 juin avec Bell Mobilité comme une séance publique dont les règles n'auraient pas été respectées; b) le directeur général et le maire comme ayant volontairement induit la population en erreur; c) le projet comme illégal au regard de la *Loi sur l'aménagement et l'urbanisme*; d) la Municipalité comme dissimulant de l'information en raison d'une erreur de numéro de lot qu'elle qualifie d'inversion cléricale de deux chiffres; et e) l'ensemble comme fondé."
+            },
+            {
+              "text_en": "**¶13 — The by-law explainers (R-6).** That the Observer claims to « watch » council and to « explain » municipal regulations although the publisher is not a lawyer, citing page 51 of R-5 and the *Explicateur de règlement* section.",
+              "text_fr": "**¶13 — Les explicatifs de règlements (R-6).** Que l'Observer prétend « surveiller » le conseil et « expliquer » la réglementation municipale bien que l'éditeur ne soit pas avocat, citant la page 51 de R-5 et la section *Explicateur de règlement*."
+            },
+            {
+              "text_en": "**¶14–16 — Effect.** That these publications and the publisher's public interventions question the integrity, honesty and competence of elected officials and staff without serious factual basis, rest on personal perceptions and speculation, and feed public distrust of the administration.",
+              "text_fr": "**¶14–16 — Effet.** Que ces publications et les interventions publiques de l'éditeur remettent en cause l'intégrité, l'honnêteté et la compétence des élus et des employés sans fondement factuel sérieux, reposent sur des perceptions et des spéculations, et alimentent la méfiance envers l'administration."
+            },
+            {
+              "text_en": "**¶17–18 — Breach.** That this conduct breaches undertakings in the sealed settlement.",
+              "text_fr": "**¶17–18 — Manquement.** Que ces agissements contreviennent aux engagements pris dans le règlement scellé."
+            },
+            {
+              "text_en": "**¶19–20 — Warnings.** That the Municipality asked him « à plusieurs reprises », verbally and in writing, to correct the situation, citing the email chain (R-7).",
+              "text_fr": "**¶19–20 — Avertissements.** Que la Municipalité lui a demandé « à plusieurs reprises », verbalement et par écrit, de rectifier la situation, citant la chaîne de courriels (R-7)."
+            },
+            {
+              "text_en": "**¶21–22 — Contact and harassment.** That he used email with the communications officer to « dicter la langue des publications de la municipalité », citing his June 29, 2026 email (R-7, pp. 18–19), and that his « répété et entêté » conduct amounts to civil harassment.",
+              "text_fr": "**¶21–22 — Contact et harcèlement.** Qu'il utilise le courriel avec la responsable des communications pour « dicter la langue des publications de la municipalité », citant son courriel du 29 juin 2026 (R-7, p. 18–19), et que son comportement « répété et entêté » s'apparente à du harcèlement civil."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text_en": "**The orders sought (conclusions):**",
+          "text_fr": "**Les ordonnances demandées (conclusions) :**"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text_en": "that he comply with the settlement;",
+              "text_fr": "qu'il respecte le règlement;"
+            },
+            {
+              "text_en": "that he remove the R-4 cover photo, the content identified in R-3 to R-5, and the R-6 *Explicateur de règlement* **in its entirety**;",
+              "text_fr": "qu'il retire la photo de couverture R-4, les contenus visés aux pièces R-3 à R-5, et l'*Explicateur de règlement* R-6 **en totalité**;"
+            },
+            {
+              "text_en": "that he cease, on Facebook or any other medium, verbally or in writing, any defamatory statement or false information about the Municipality, its representatives and employees;",
+              "text_fr": "qu'il cesse, sur Facebook ou tout autre médium, verbalement ou par écrit, tout propos diffamatoire ou toute fausse information visant la Municipalité, ses représentants et ses employés;"
+            },
+            {
+              "text_en": "that he not publish anything defaming its representatives or employees, directly or indirectly, personally or by reference to their jobs;",
+              "text_fr": "qu'il ne publie rien qui diffame ses représentants ou employés, directement ou indirectement, personnellement ou en mentionnant leur emploi;"
+            },
+            {
+              "text_en": "that he cease any false information about the Municipality's actions, « notamment … quant à la légalité des actes » of the Municipality, its representatives or employees, and the application of the law to it;",
+              "text_fr": "qu'il cesse toute fausse information quant aux actions de la Municipalité, « notamment … quant à la légalité des actes » de la Municipalité, de ses représentants ou employés, et à l'application de la loi à son égard;"
+            },
+            {
+              "text_en": "a declaration that his conduct is **abusive**;",
+              "text_fr": "une déclaration que son comportement est **abusif**;"
+            },
+            {
+              "text_en": "a declaration that his conduct is **civil harassment** of the Municipality, its employees and representatives;",
+              "text_fr": "une déclaration que son comportement constitue du **harcèlement civil** envers la Municipalité, ses employés et ses représentants;"
+            },
+            {
+              "text_en": "that he stop communicating with Ms. Isabelle Tanguay **or any other employee or elected representative**, except to obtain municipal services;",
+              "text_fr": "qu'il cesse de communiquer avec Mme Isabelle Tanguay **ou tout autre employé ou représentant élu**, sauf pour obtenir des services municipaux;"
+            },
+            {
+              "text_en": "that he repay extrajudicial fees and disbursements **estimated at $30,000**, *à parfaire*;",
+              "text_fr": "qu'il rembourse les honoraires et déboursés extrajudiciaires **estimés à 30 000 $**, *à parfaire*;"
+            },
+            {
+              "text_en": "a reservation of the Municipality's right to return to court for any new breach, with costs.",
+              "text_fr": "la réserve du droit de la Municipalité de s'adresser de nouveau à la Cour en cas de nouveau manquement, avec frais de justice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text_en": "**The September 3 motion to dismiss** asks the Court to dismiss the publisher's contestation and cross-demand before they are heard on the merits. It will be argued at the same hearing.",
+          "text_fr": "**La demande en rejet du 3 septembre** demande à la Cour de rejeter la contestation et la demande reconventionnelle de l'éditeur avant qu'elles soient entendues au fond. Elle sera plaidée à la même audience."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "hed_en": "The Municipality's exhibits",
+      "hed_fr": "Les pièces de la Municipalité",
+      "blocks": [
+        {
+          "type": "p",
+          "text_en": "Exhibits filed with the July 3, 2026 application, as described in the application itself. All are in the public court file except R-2, which is under seal.",
+          "text_fr": "Pièces produites au soutien de la demande du 3 juillet 2026, telles que décrites dans la demande elle-même. Toutes sont au dossier public de la Cour, sauf R-2, qui est sous scellés."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text_en": "**R-1** — Judgment of February 4, 2026 (Duprat J.S.C.) homologating the settlement.",
+              "text_fr": "**R-1** — Jugement du 4 février 2026 (le juge Duprat) homologuant le règlement."
+            },
+            {
+              "text_en": "**R-2** — The *transaction et quittance* of January 22, 2026. **Under seal**; its terms cannot be disclosed.",
+              "text_fr": "**R-2** — La transaction et quittance du 22 janvier 2026. **Sous scellés**; ses modalités ne peuvent être divulguées."
+            },
+            {
+              "text_en": "**R-3** — Screenshot of the May 27, 2026 Facebook post (2 pp.).",
+              "text_fr": "**R-3** — Capture d'écran de la publication Facebook du 27 mai 2026 (2 p.)."
+            },
+            {
+              "text_en": "**R-4** — Screenshot of the Facebook page with the June 7, 2026 cover photo (2 pp.).",
+              "text_fr": "**R-4** — Capture d'écran de la page Facebook avec la photo de couverture du 7 juin 2026 (2 p.)."
+            },
+            {
+              "text_en": "**R-5** — The two Bell tower articles of June 8 and 9, 2026, *en liasse* (54 pp.).",
+              "text_fr": "**R-5** — Les deux articles sur la tour Bell des 8 et 9 juin 2026, en liasse (54 p.)."
+            },
+            {
+              "text_en": "**R-6** — The Observer's *Explicateur de règlement* section, *en liasse* (18 pp.).",
+              "text_fr": "**R-6** — La section *Explicateur de règlement* de l'Observer, en liasse (18 p.)."
+            },
+            {
+              "text_en": "**R-7** — Email exchanges between the parties, May 28 – June 29, 2026, *en liasse* (20 pp.).",
+              "text_fr": "**R-7** — Échanges de courriels entre les parties, du 28 mai au 29 juin 2026, en liasse (20 p.)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text_en": "The application is also supported by the sworn declaration of the director general (see Document evidence). The defence's own exhibits are listed in its contestation.",
+          "text_fr": "La demande est aussi appuyée par la déclaration sous serment du directeur général (voir Pièces au dossier). Les pièces de la défense sont énumérées dans sa contestation."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "hed_en": "Payments on Dunton Rainville file 123625, by date",
+      "hed_fr": "Paiements au dossier 123625 de Dunton Rainville, par date",
+      "blocks": [
+        {
+          "type": "p",
+          "text_en": "Every line on that file in the accounts lists council approved, with the date of the sitting that approved it. The date is when council approved the payment, not when the work was done.",
+          "text_fr": "Chaque ligne à ce dossier dans les listes de comptes approuvées par le conseil, avec la date de la séance qui l'a approuvée. La date est celle de l'approbation, non celle du travail."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text_en": "**December 1, 2025** — $17,388.05; $9,958.85; $448.40 (Round 1)",
+              "text_fr": "**1er décembre 2025** — 17 388,05 $; 9 958,85 $; 448,40 $ (premier recours)"
+            },
+            {
+              "text_en": "**January 19, 2026** — $606.50 (Round 1)",
+              "text_fr": "**19 janvier 2026** — 606,50 $ (premier recours)"
+            },
+            {
+              "text_en": "*February 4, 2026 — the Court homologates the settlement.*",
+              "text_fr": "*4 février 2026 — la Cour homologue le règlement.*"
+            },
+            {
+              "text_en": "**April 13, 2026** — $11,662.20",
+              "text_fr": "**13 avril 2026** — 11 662,20 $"
+            },
+            {
+              "text_en": "**May 4, 2026** — $595.87; $195.46",
+              "text_fr": "**4 mai 2026** — 595,87 $; 195,46 $"
+            },
+            {
+              "text_en": "*July 3, 2026 — the Municipality files its new application.*",
+              "text_fr": "*3 juillet 2026 — la Municipalité dépose sa nouvelle demande.*"
+            },
+            {
+              "text_en": "**August 3, 2026** — $11,945.50",
+              "text_fr": "**3 août 2026** — 11 945,50 $"
+            },
+            {
+              "text_en": "**October 6, 2026** — $10,341.49; $10,345.70",
+              "text_fr": "**6 octobre 2026** — 10 341,49 $; 10 345,70 $"
+            }
+          ]
+        },
+        {
+          "type": "fact",
+          "status": "documented",
+          "head_en": "The totals",
+          "head_fr": "Les totaux",
+          "body_en": "**$73,488.02** in all. **$28,401.80** before the settlement was homologated; **$45,086.22** after it; **$32,632.69** of that after the July 3 application. No line cites a resolution number. Lists after October 6, 2026 have not yet been reviewed.",
+          "body_fr": "**73 488,02 $** au total. **28 401,80 $** avant l'homologation du règlement; **45 086,22 $** après; dont **32 632,69 $** après la demande du 3 juillet. Aucune ligne ne cite de numéro de résolution. Les listes postérieures au 6 octobre 2026 n'ont pas encore été examinées."
+        },
+        {
+          "type": "fact",
+          "status": "analysis",
+          "head_en": "What is inference",
+          "head_fr": "Ce qui relève de l'inférence",
+          "body_en": "The lists name the file number only. That 123625 is this case is the publisher's inference from timing and amounts; the firm's own reference on the court filings is 123 635, one digit apart, and the Municipality has not confirmed the link. The invoices were requested by access request and withheld as privileged.",
+          "body_fr": "Les listes ne donnent que le numéro de dossier. Que 123625 corresponde à cette affaire est une inférence de l'éditeur tirée des dates et des montants; la référence du cabinet sur les actes de procédure est 123 635, à un chiffre près, et la Municipalité n'a pas confirmé le lien. Les factures ont été demandées par demande d'accès et refusées au motif du secret professionnel."
+        }
+      ]
+    },
+    {
+      "type": "section",
       "hed_en": "What is actually at issue on January 15",
       "hed_fr": "Ce qui est réellement en jeu le 15 janvier",
       "blocks": [
