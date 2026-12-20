@@ -16,15 +16,15 @@
 # If something is wrong, GitHub emails you and the homepage keeps the last good version.
 
 hero:
-  path: /en/council-watch/december-7-2026/
-  sitting: 2026-12-07
-  label_en: Council wrap-up · Regular sitting
-  label_fr: Bilan du conseil · Séance ordinaire
-  image: /images/townhall.jpg
-  position: center 55%
-  alt_en: Ormstown town hall.
-  alt_fr: L’hôtel de ville d’Ormstown.
-  credit: Stray Dog Media
+  path: /en/council-watch/december-21-2026-preview/
+  sitting: 2026-12-21
+  label_en: Council Watch · Budget preview
+  label_fr: Conseil municipal · Aperçu du budget
+  image: /images/council-watch-december-21-2026-preview.jpg
+  position: center 30%
+  alt_en: Bar chart of Ormstown’s adopted budgets, 2023 to 2026, with a dashed outline and a question mark for 2027.
+  alt_fr: Graphique à barres des budgets adoptés d’Ormstown, de 2023 à 2026, avec un contour pointillé et un point d’interrogation pour 2027.
+  credit: Chart, The Ormstown Observer
 
 cards:
   - path: /en/community/holiday-events-2026/
@@ -37,14 +37,14 @@ cards:
     alt_fr: Illustration d’Ormstown à Noël, avec l’hôtel de ville et le château d’eau ORMSTOWN ornés de lumières colorées, des sapins décorés et de la neige qui tombe.
     credit: Illustration, The Ormstown Observer
 
-  - path: /en/council-watch/events-contract-added-spending/
-    sitting: 2026-11-23
-    label_en: Council Watch · Spending
-    label_fr: Conseil municipal · Dépenses
-    image: /images/council-watch-events-contract-added-spending.jpg
-    position: center 40%
-    alt_en: Tents and families at Ormstown’s Fête nationale in Parc Lindsay-Cullen, June 2025.
-    alt_fr: Chapiteaux et familles à la fête nationale d’Ormstown, au parc Lindsay-Cullen, en juin 2025.
+  - path: /en/council-watch/december-7-2026/
+    sitting: 2026-12-07
+    label_en: Council wrap-up · Regular sitting
+    label_fr: Bilan du conseil · Séance ordinaire
+    image: /images/townhall.jpg
+    position: center 55%
+    alt_en: Ormstown town hall.
+    alt_fr: L’hôtel de ville d’Ormstown.
     credit: Stray Dog Media
 
   - path: /en/wind-energy-hsl/
