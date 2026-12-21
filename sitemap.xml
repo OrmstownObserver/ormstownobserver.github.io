@@ -978,4 +978,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/toit-vert-development/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/toit-vert-development/"/>
   </url>
+  <url>
+    <loc>https://ormstownobserver.ca/en/editorials/payment-list-before-vote-2026/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/editorials/payment-list-before-vote-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/editoriaux/liste-paiements-avant-vote-2026/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/editoriaux/liste-paiements-avant-vote-2026/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/editorials/payment-list-before-vote-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/editoriaux/liste-paiements-avant-vote-2026/"/>
+  </url>
 </urlset>
