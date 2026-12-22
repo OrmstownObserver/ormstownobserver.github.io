@@ -29,13 +29,11 @@
   var CHART_SRI = 'sha384-bs/nf9FbdNouRbMiFcrcZfLXYPKiPaGVGplVbv7dLGECccEXDW+S3zjqSKR5ZEaD';
 
   /* ---------- theme ---------- */
-  // Three states, matching observer.css: an explicit data-theme wins;
-  // otherwise the system preference decides.
+  // The site is light-only since 2026-12-22 (the dark Night Edition was
+  // retired), so the system preference no longer decides.
   function mode() {
     var set = document.documentElement.getAttribute('data-theme');
-    if (set === 'dark' || set === 'light') return set;
-    try { return global.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
-    catch (e) { return 'light'; }
+    return set === 'dark' ? 'dark' : 'light';
   }
   function token(name, fallback) {
     try {
@@ -133,11 +131,6 @@
       }
     }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   }
-  try {
-    var mq = global.matchMedia('(prefers-color-scheme: dark)');
-    if (mq.addEventListener) mq.addEventListener('change', fireTheme);
-    else if (mq.addListener) mq.addListener(fireTheme);
-  } catch (e) {}
 
   /* ---------- lazy Chart.js ---------- */
   var chartPromise = null;

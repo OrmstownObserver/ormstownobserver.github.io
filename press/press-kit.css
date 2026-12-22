@@ -10,14 +10,13 @@
    runtime that re-declares a bare :root with HARDCODED LIGHT
    values for --muted, --ink-light and --border. Because it is
    appended last it beats observer.css at equal specificity, and
-   those three are NOT restated in the dark blocks. So they are
-   stuck light in dark mode. This file therefore never uses them:
+   those three were never restated for the (now retired) dark
+   theme. This file therefore never uses them:
      --muted / --ink-light  ->  use --ink-soft
      --border               ->  use --hair (or --border-warm)
    Tokens the header also sets (--ink, --paper, --paper-dark,
-   --accent, --rule) ARE safe: observer.css restates them inside
-   :root[data-theme=dark] / :root:not([data-theme=light]), which
-   outranks a bare :root.
+   --accent, --rule) are safe. The site is light-only since
+   2026-12-22 (the dark Night Edition was retired).
 
    The other trap is --confirm-bg / --pending-bg / --confirm-hair
    / --pending-hair: light-only, never restated for dark. Status
@@ -40,14 +39,6 @@
   --kit-wrap:   1060px;
   --kit-column: 680px;
   --kit-nav-h:  50px;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --st-doc: #9db4e0;
-  }
-}
-:root[data-theme="dark"] {
-  --st-doc: #9db4e0;
 }
 :root[data-theme="light"] {
   --st-doc: #2c3e63;

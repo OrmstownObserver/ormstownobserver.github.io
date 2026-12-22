@@ -210,7 +210,8 @@ whitelisting discipline as `front-page.js` and `ask.js`.
 
 ## Design notes, if you are extending the components
 
-The kit is built on `observer.css` tokens and inherits dark mode from them. Two
+The kit is built on `observer.css` tokens. The site is light-only since 2026-12-22
+(the dark Night Edition and its toggle were retired). Two
 hazards are worked around in `press-kit.css` and are worth knowing before you add
 a rule:
 
@@ -284,7 +285,7 @@ place to stay for the first few kits.
 ## Before you publish
 
 - both languages render, and the FR/EN switch in the hero goes to the right page
-- light **and** dark (masthead toggle) — no grey-on-grey anywhere
+- no grey-on-grey anywhere
 - 390 px wide: no horizontal scroll, the section nav collapses to a
   "current section ▾" button
 - ⌘P: no masthead, no nav, no buttons, black on white, document URLs printed

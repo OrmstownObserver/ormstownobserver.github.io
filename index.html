@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/app/favicon-32.png">
-<meta name="theme-color" content="#0f141b">
+<meta name="theme-color" content="#faf8f4">
 <meta name="apple-mobile-web-app-title" content="Observer">
 <script>
   (function(){
@@ -24,8 +24,7 @@
 <script>
   (function(){
     try {
-      var t = localStorage.getItem('observerTheme');
-      if (t !== 'dark' && t !== 'light') t = 'dark'; document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-theme','light');
     } catch(e) {}
   })();
 </script>
@@ -218,14 +217,6 @@
   .topic-card:hover .topic-title { color: var(--accent); }
   /* Night Edition: in dark mode the ruled grid becomes filled panels with a
      gap between them (light mode keeps the newspaper grid). */
-  :root[data-theme="dark"] .topic-grid { gap: 10px; border-left: 0; }
-  :root[data-theme="dark"] .topic-card { background: var(--surface-card); border: 1px solid var(--hair); }
-  :root[data-theme="dark"] .topic-card:hover { background: var(--card-hover); }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .topic-grid { gap: 10px; border-left: 0; }
-    :root:not([data-theme="light"]) .topic-card { background: var(--surface-card); border: 1px solid var(--hair); }
-    :root:not([data-theme="light"]) .topic-card:hover { background: var(--card-hover); }
-  }
   /* Topic icon: from images/icons/, drawn inline so it takes the accent
      colour and follows the theme. Kicker left, icon right. */
   .topic-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -282,24 +273,10 @@
   .topic-rail-item .topic-icon { grid-column: 1; grid-row: 1 / span 5; width: 26px; height: 26px; }
   .topic-rail-item > *, .topic-rail-item .topic-kicker { grid-column: 2; }
   .topic-rail-item .topic-cta { margin-top: 2px; }
-  :root[data-theme="dark"] .topic-rail .topic-rail-item { background: transparent; border: 0; border-bottom: 1px solid var(--hair); }
-  :root[data-theme="dark"] .topic-rail .topic-rail-item:hover { background: var(--card-hover); }
-  :root[data-theme="dark"] .topic-rail .topic-rail-item:last-child { border-bottom: 0; }
-  :root[data-theme="dark"] .topics .topic-lead > .topic-card-ledger.topic-card { border-color: var(--hair); border-top-color: var(--accent); }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .topic-rail .topic-rail-item { background: transparent; border: 0; border-bottom: 1px solid var(--hair); }
-    :root:not([data-theme="light"]) .topic-rail .topic-rail-item:hover { background: var(--card-hover); }
-    :root:not([data-theme="light"]) .topic-rail .topic-rail-item:last-child { border-bottom: 0; }
-    :root:not([data-theme="light"]) .topics .topic-lead > .topic-card-ledger.topic-card { border-color: var(--hair); border-top-color: var(--accent); }
-  }
   /* Files: each card opens on its status, set as a band across the top. */
   .topic-files .topic-meta {
     order: -1; margin: -18px -18px 6px; padding: 10px 18px;
     background: var(--paper-dark); border-bottom: 1px solid var(--border);
-  }
-  :root[data-theme="dark"] .topic-files .topic-meta { background: var(--paper); border-bottom-color: var(--hair); }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .topic-files .topic-meta { background: var(--paper); border-bottom-color: var(--hair); }
   }
 
   /* The Ledger card carries the CURRENT YEAR's approved total, matching what

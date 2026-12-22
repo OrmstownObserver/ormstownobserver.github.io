@@ -285,7 +285,7 @@ const V2 = {
     const explainers = SNAPSHOT.records.filter((r) => r.explainer && r.explainer[lg]).map((r) => r.explainer[lg]);
     const missing = explainers.filter((href) => html.indexOf('href="' + href + '"') < 0);
     check(!missing.length, `${lg}: every explainer in the snapshot also has a no-JS fallback card` + (missing.length ? ': ' + missing.join(', ') : ''));
-    check(/<link rel="stylesheet" href="\/observer\.css">/.test(html) && html.indexOf("localStorage.getItem('observerTheme')") > 0, `${lg}: page is on observer.css with the pre-paint theme script`);
+    check(/<link rel="stylesheet" href="\/observer\.css">/.test(html) && html.indexOf("setAttribute('data-theme','light')") > 0, `${lg}: page is on observer.css with the pre-paint theme script`);
     check(!/\sdata-(en|fr)[=\s>]/.test(html), `${lg}: no data-en/data-fr attributes (observer-header.js would hide them)`);
   }
 

@@ -76,8 +76,8 @@
     .obs-hamburger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
 
     /* ── MASTHEAD CONTROLS ──
-       The theme toggle sits alone at the LEFT; the right edge belongs to the
-       hamburger. Language used to share this corner, but a bilingual paper's
+       The right edge belongs to the hamburger. (The left held the light/dark
+       toggle until 2026-12-22, when the site went light-only.) Language used to share this corner, but a bilingual paper's
        language choice is not a minor control — it now has its own centred bar
        under the masthead rule (.obs-langbar) with the languages named in full. */
     .obs-controls{
@@ -112,46 +112,15 @@
     .obs-lang button:last-child{border-right:none;}
     .obs-lang button.is-active{background:var(--accent);color:#fff;}
     .obs-lang button:not(.is-active):hover{background:var(--paper-dark);}
-    /* Dark mode lifts --accent to a pale coral #f2857d, on which #fff is ~2.5:1.
-       Scoped to html.obs-ds — the class is only set on pages that link
-       observer.css, so the ~80 legacy light-only pages (where --accent stays
-       #b5161b and #fff is correct) are never touched, even when the reader's
-       OS is dark. */
-    html.obs-ds[data-theme=dark] .obs-lang button.is-active{color:#0f141b;}
-    @media (prefers-color-scheme:dark){
-      html.obs-ds:not([data-theme=light]) .obs-lang button.is-active{color:#0f141b;}
-    }
     @media (max-width:420px){
       .obs-lang button{padding:6px 12px;}
     }
 
-    /* ── THEME TOGGLE (sits beside the lang toggle) ──
-       Only shown on pages that link observer.css. The [hidden] guard is
-       load-bearing: a bare display:inline-flex would out-order the UA's
-       [hidden]{display:none} and leave a dead button on the ~58 pages that
-       have not been converted yet. */
-    .obs-theme[hidden]{display:none;}
-    .obs-theme{
-      display:inline-flex; align-items:center; justify-content:center;
-      width:32px; height:29px;
-      border:1.5px solid var(--control-line, var(--ink)); background:var(--paper);
-      color:var(--ink); cursor:pointer; padding:0;
-      transition:background .15s,color .15s;
-    }
-    .obs-theme:hover{background:var(--paper-dark);}
-    .obs-theme svg{width:15px;height:15px;display:block;}
-    .obs-theme .obs-moon{display:none;}
-    html[data-theme=dark] .obs-theme .obs-moon{display:block;}
-    html[data-theme=dark] .obs-theme .obs-sun{display:none;}
-    @media (prefers-color-scheme:dark){
-      html:not([data-theme=light]) .obs-theme .obs-moon{display:block;}
-      html:not([data-theme=light]) .obs-theme .obs-sun{display:none;}
-    }
     @media (max-width:520px){ .obs-controls{gap:6px;} }
     /* Phone masthead. It used to stand 244px tall at 375px wide, close to a
        third of the first screen before any story. Compact form: the region
-       flag and tagline go, the name sits on one or two short lines between the
-       theme toggle and the hamburger, and the language bar tightens (34px
+       flag and tagline go, the name sits on one or two short lines, centred,
+       clear of the hamburger, and the language bar tightens (34px
        tall on phones, 30px on desktop, since 2026-10-19). */
     @media (max-width:520px){
       .obs-masthead{padding:12px 14px 12px;border-top-width:4px;overflow:hidden;}
@@ -165,7 +134,6 @@
       .obs-hist{width:36px;height:28px;}
       .obs-controls,.obs-hamburger{top:calc(50% - 23px);}
       .obs-hamburger{right:-6px;padding:11px 8px;}
-      .obs-theme{width:36px;height:36px;}
     }
 
     /* ── INSTALLED APP (display-mode: standalone) ──
@@ -252,7 +220,8 @@
        Shown only where installing is possible and not already done: browsers
        that fire beforeinstallprompt (Chrome, Edge, Samsung Internet) and
        iPhone/iPad, where it opens the Add to Home Screen steps. Hidden
-       inside the installed app. Same [hidden] guard as .obs-theme. */
+       inside the installed app. The [hidden] guard is load-bearing:
+       a bare display:inline-flex would out-order the UA's [hidden] rule. */
     .obs-install[hidden]{display:none;}
     .obs-install{
       display:inline-flex; align-items:center; justify-content:center; gap:9px;
@@ -351,18 +320,6 @@
   <div class="obs-masthead">
     <div class="obs-masthead-inner">
       <div class="obs-controls">
-        <button class="obs-theme" id="obs-theme-btn" type="button" hidden
-          aria-label="Toggle light or dark theme" title="Light / dark">
-          <svg class="obs-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
-          </svg>
-          <svg class="obs-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-          </svg>
-        </button>
       </div>
       <div class="obs-rule-double"></div>
       <div class="obs-flag">Ormstown &amp; Haut-Saint-Laurent · Québec</div>
@@ -667,43 +624,13 @@
   });
   if(histFwd) histFwd.addEventListener('click', function(){ history.forward(); });
 
-  // ── THEME LOGIC ──
-  // The toggle is only offered on pages whose colours invert: pages on
-  // observer.css, and article pages that load /article-night.css (the dark
-  // layer for their inline palettes, 2026-10-15). Both advertise themselves
-  // with --obs-css. A page with neither stays light-only.
-  var themeBtn = document.getElementById('obs-theme-btn');
-  var hasDesignSystem = false;
-  try{
-    hasDesignSystem = getComputedStyle(document.documentElement)
-      .getPropertyValue('--obs-css').trim() !== '';
-  }catch(e){}
-
-  if(hasDesignSystem){
-    // Lets CSS above target only pages whose tokens actually invert.
-    document.documentElement.classList.add('obs-ds');
-  }
-
-  if(themeBtn && hasDesignSystem){
-    themeBtn.hidden = false;
-
-    var currentTheme = function(){
-      var set = document.documentElement.getAttribute('data-theme');
-      return set === 'light' ? 'light' : 'dark';
-    };
-
-    themeBtn.addEventListener('click', function(){
-      var next = currentTheme() === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try{ localStorage.setItem('observerTheme', next); } catch(e){}
-    });
-
-    // Night Edition is the default (2026-10-15): a reader who has never
-    // chosen gets dark; an explicit choice from the toggle always wins.
-    var savedTheme = null;
-    try{ savedTheme = localStorage.getItem('observerTheme'); }catch(e){}
-    document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
-  }
+  // ── THEME ──
+  // Light only since 2026-12-22 (editor's decision: readers found the dark
+  // "Night Edition" too gloomy). The pre-paint script in every page sets
+  // data-theme="light"; this repeats it for any page or stale template that
+  // still carries the old script, and clears the old toggle's saved choice.
+  document.documentElement.setAttribute('data-theme', 'light');
+  try{ localStorage.removeItem('observerTheme'); }catch(e){}
 
   // ── LANG LOGIC ──
   window.obsSetLang = function(lang){

@@ -35,30 +35,25 @@
      3. delete the page's inline :root token block
      4. replace hardcoded colours with tokens — #fff card grounds
         become var(--surface-card), greys become var(--ink-soft) —
-        or they will not adapt in dark mode
+        or they will not follow the tokens
 
-   Pages that do NOT link this file keep their inline tokens and
-   stay light-only. That is deliberate: it makes the rollout safe
-   one page at a time.
+   Pages that do NOT link this file keep their inline tokens.
 
-   Pre-paint theme script — paste into <head> BEFORE this link so
-   a saved dark preference doesn't flash light on load:
+   Pre-paint theme script — paste into <head> BEFORE this link:
 
-     <script>(function(){try{var t=localStorage.getItem('observerTheme');
-     if(t!=='dark'&&t!=='light')t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-   (Dark "Night Edition" is the default since 2026-10-15; the toggle saves 'light'.)
+     <script>(function(){try{document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+   (Light is the only theme since 2026-12-22; the dark "Night Edition"
+   and its header toggle were retired.)
 
    The palette is the paper's own house system — ink #1a1a1a,
-   paper #faf8f4, accent #b5161b, rule #c8b97a. Dark mode is the
-   "Night Edition" (2026-10-14): blue-black paper #0f141b, coral
-   accent #f2857d, and the paper's ink rules turn to slate. Rules
-   and outlines use --line (structural) or --control-line (input
-   and button borders, kept >= 3:1); both equal --ink in light mode.
+   paper #faf8f4, accent #b5161b, rule #c8b97a. Rules and outlines
+   use --line (structural) or --control-line (input and button
+   borders, kept >= 3:1).
    ============================================================ */
 
 :root {
-  /* Sentinel — observer-header.js checks this to decide whether to
-     render the theme toggle. Never remove it. */
+  /* Sentinel — marks pages built on this file. (It used to switch on the
+     light/dark toggle, retired 2026-12-22.) */
   --obs-css: 1;
 
   color-scheme: light;
@@ -232,80 +227,11 @@
   --story-thumb-h: 160px;
 }
 
-/* ── Dark palette ──
-   Applied when the reader's system asks for dark, unless they have
-   explicitly chosen light via the header toggle. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    /* "Night Edition" (2026-10-14): blue-black ground, cool white text,
-       coral accent, slate rules, filled cards. */
-    --ink:          #e6eaf0;
-    --ink-soft:     #9ba7b5;
-    --paper:        #0f141b;
-    --paper-dark:   #171e28;
-    --accent:       #f2857d;
-    --accent-bg:    #2b1c22;
-    --accent-press: #f4a6a8;  /* hover/active lifts lighter on dark */
-    --rule:         #b4975a;
-    --hair:         #253040;
-    --border-warm:  #2d3a4a;
-    --line:         #34425a;
-    --control-line: #66778f;
-    --card-hover:   #1e2733;
-    --confirm:      #7fcf9b;
-    --warn:         #f59a94;
-    --pending:      #e3c072;
-    --chrome-bg:    #090d12;
-    --chrome-text:  #e6eaf0;
-    --chrome-soft:  #7f8c9b;
-    --surface-card: #171e28;
-    --text-on-accent: #0f141b;  /* white on coral is only 2.5:1 */
-    /* observer-header.js re-declares these aliases with LIGHT values after
-       this file loads; restate them here or dark pages get beige card
-       borders and #555 labels on a near-black ground. */
-    --muted:        var(--ink-soft);
-    --ink-light:    var(--ink-soft);
-    --border:       var(--hair);
-    --accent-light: var(--accent-bg);
-  }
-}
-
-/* Explicit choice from the header toggle always wins. */
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  /* "Night Edition" (2026-10-14): blue-black ground, cool white text,
-     coral accent, slate rules, filled cards. */
-  --ink:          #e6eaf0;
-  --ink-soft:     #9ba7b5;
-  --paper:        #0f141b;
-  --paper-dark:   #171e28;
-  --accent:       #f2857d;
-  --accent-bg:    #2b1c22;
-  --accent-press: #f4a6a8;  /* hover/active lifts lighter on dark */
-  --rule:         #b4975a;
-  --hair:         #253040;
-  --border-warm:  #2d3a4a;
-  --line:         #34425a;
-  --control-line: #66778f;
-  --card-hover:   #1e2733;
-  --confirm:      #7fcf9b;
-  --warn:         #f59a94;
-  --pending:      #e3c072;
-  --chrome-bg:    #090d12;
-  --chrome-text:  #e6eaf0;
-  --chrome-soft:  #7f8c9b;
-  --surface-card: #171e28;
-  --text-on-accent: #0f141b;  /* white on coral is only 2.5:1 */
-  /* observer-header.js re-declares these aliases with LIGHT values after
-     this file loads; restate them here or dark pages get beige card
-     borders and #555 labels on a near-black ground. */
-  --muted:        var(--ink-soft);
-  --ink-light:    var(--ink-soft);
-  --border:       var(--hair);
-  --accent-light: var(--accent-bg);
-}
-
+/* ── Light only (since 2026-12-22) ──
+   The dark "Night Edition" palette (2026-10-14 to 2026-12-22) was removed
+   when the editor made light the site's only look: readers found the dark
+   blue too gloomy. It is in git history if it is ever wanted back. The
+   block below pins the light tokens for pages that set data-theme. */
 :root[data-theme="light"] {
   color-scheme: light;
   --ink:         #1a1a1a;

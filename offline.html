@@ -12,8 +12,7 @@
       var lang = saved || (navigator.language && navigator.language.toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
       if (lang === 'fr') document.documentElement.classList.add('lang-fr');
       document.documentElement.setAttribute('lang', lang);
-      var t = localStorage.getItem('observerTheme');
-      if (t !== 'dark' && t !== 'light') t = 'dark'; document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-theme','light');
     } catch(e) {}
   })();
 </script>
@@ -31,10 +30,6 @@
     border: 1.5px solid var(--control-line); background: var(--paper); color: var(--ink);
   }
   .offline button { background: var(--accent); border-color: var(--accent); color: #fff; }
-  html.obs-ds[data-theme=dark] .offline button { color: #0f141b; }
-  @media (prefers-color-scheme: dark) {
-    html.obs-ds:not([data-theme=light]) .offline button { color: #0f141b; }
-  }
 </style>
 <script src="/observer-header.js" defer></script>
 </head>

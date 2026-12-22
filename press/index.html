@@ -13,8 +13,7 @@
 <meta property="og:url" content="https://ormstownobserver.ca/press/">
 <meta property="og:image" content="https://ormstownobserver.ca/images/townhall.jpg">
 
-<script>(function(){try{var t=localStorage.getItem('observerTheme');
-if(t!=='dark'&&t!=='light')t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,10 +31,6 @@ if(t!=='dark'&&t!=='light')t='dark';document.documentElement.setAttribute('data-
   .idx-kit-head { background: var(--ink); color: var(--paper); padding: var(--s3) var(--s4); display: flex; flex-wrap: wrap; gap: var(--s2); align-items: baseline; justify-content: space-between; }
   /* --ink turns near-white in dark mode, which put the gold case label on a
      white bar; the bar is chrome, so it stays dark in both themes. */
-  :root[data-theme="dark"] .idx-kit-head { background: var(--chrome-bg); color: var(--chrome-text); }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .idx-kit-head { background: var(--chrome-bg); color: var(--chrome-text); }
-  }
   .idx-kit-case { font-family: var(--font-label); font-size: var(--size-label); font-weight: 700; letter-spacing: var(--track-kicker); text-transform: uppercase; color: var(--rule); }
   .idx-kit-date { font-family: var(--font-label); font-size: var(--size-fine); letter-spacing: .08em; text-transform: uppercase; color: var(--chrome-soft); }
   .idx-kit-body { padding: var(--s4); }

@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<script>(function(){try{var t=localStorage.getItem('observerTheme');if(t!=='dark'&&t!=='light')t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aperçu du budget : ce qu’Ormstown décide le 21 décembre, en graphiques &mdash; L&rsquo;Ormstown Observer</title>
 <meta name="description" content="Le conseil d’Ormstown adopte le budget 2027, le PTI 2027-2029 et les taux de taxes 2027 le lundi 21 décembre 2026. Le point de départ de 2026 en graphiques : d’où vient l’argent, où il va, ce que paie le taux de taxe et les projets prévus en 2027.">
@@ -188,7 +188,6 @@
      Night Edition can restep them. Palette validated with the dataviz
      validator on #faf8f4 (light) and #0f141b (dark). */
   :root { --v0:#6aabf1; --v1:#1b64be; --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --ghost:#e6dfd2; }
-  :root[data-theme="dark"] { --v0:#1757ac; --v1:#519ced; --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --ghost:#253040; }
   figure.viz-fig { margin: 30px 0 34px; padding: 18px 18px 12px; border: 1px solid var(--border); border-radius: 4px; background: var(--paper); }
   .viz-head { margin-bottom: 10px; }
   .viz-title { font-family: 'Libre Baskerville', serif; font-weight: 700; font-size: 1.05rem; margin: 0 0 4px; line-height: 1.35; }
@@ -214,7 +213,6 @@
   details.viz-table { margin-top: 10px; font-size: 0.9rem; }
   details.viz-table summary { cursor: pointer; font-weight: 700; color: var(--accent); font-size: 0.82rem; letter-spacing: .03em; padding: 6px 0; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-  :root[data-theme="dark"] table.reso-table td { background: transparent; }
   .rate-grid { overflow-x: auto; }
   .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 18px 0 26px; }
   .two-col .fact-box { margin: 0; }

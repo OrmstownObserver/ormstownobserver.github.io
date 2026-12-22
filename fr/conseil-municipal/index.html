@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<script>(function(){try{var t=localStorage.getItem('observerTheme');if(t!=='dark'&&t!=='light')t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Conseil municipal — L'Ormstown Observer</title>
 <meta name="description" content="Comptes rendus en langage clair des séances du conseil municipal d'Ormstown — ce qui a été décidé, ce qui a été discuté et ce qu'il faut surveiller, tirés des diffusions publiques avant la publication du procès-verbal officiel.">
@@ -47,8 +47,6 @@
   .story-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; margin-bottom: 36px; }
   .story-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; color: inherit; text-decoration: none; }
   .story-card:hover { background: var(--accent-light); }
-  :root[data-theme="dark"] .story-card { background: #171e28; }
-  :root[data-theme="dark"] .story-card:hover { background: var(--accent-light); }
   .sc-thumb { height: 140px; background-size: cover; background-position: center; flex-shrink: 0; }
   .sc-icon { display: flex; align-items: center; justify-content: center; background: var(--accent-light); }
   .sc-icon span { display: block; width: 44px; height: 44px; background: var(--accent); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
@@ -60,7 +58,6 @@
   @media (max-width: 600px) {
     .story-grid { grid-template-columns: 1fr; gap: 0; border-top: 2px solid var(--ink); }
     .story-card { flex-direction: row; gap: 14px; padding: 12px 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; }
-    :root[data-theme="dark"] .story-card { background: none; }
     .sc-thumb { width: 96px; height: 72px; }
     .sc-icon span { width: 30px; height: 30px; }
     .sc-body { padding: 0; }

@@ -5,8 +5,7 @@
    Observer's tokens (--paper, --muted, --border, --accent ...) and
    adds only string lights, a greeting line, gentle snow and
    candy-stripe rules. Nothing here changes layout, type sizes or
-   colours of content, so every page stays readable and the
-   Night Edition (dark) keeps working.
+   colours of content, so every page stays readable.
 
    HOW IT LOADS — observer-header.js, which every page already
    loads, adds it. No page or template needs editing. It switches
@@ -29,11 +28,6 @@ html.obs-festive {
   --fest-gold:  #d9a93f;
   --fest-cream: #fff2c9;
   --fest-snow:  rgba(110, 135, 185, .55);
-}
-:root[data-theme="dark"].obs-festive {
-  --fest-red:   #e0525a;
-  --fest-green: #5fd08a;
-  --fest-snow:  rgba(255, 255, 255, .65);
 }
 
 /* ── String lights + greeting ─────────────────────────────── */
@@ -71,10 +65,6 @@ html.obs-festive .obs-footer {
   background-image: repeating-linear-gradient(90deg,
     var(--fest-red) 0 14px, #ffffff 14px 20px, var(--fest-green) 20px 34px, #ffffff 34px 40px);
   background-size: 100% 5px; background-repeat: no-repeat; background-position: top;
-}
-:root[data-theme="dark"].obs-festive .obs-footer {
-  background-image: repeating-linear-gradient(90deg,
-    var(--fest-red) 0 14px, #2a3342 14px 20px, var(--fest-green) 20px 34px, #2a3342 34px 40px);
 }
 
 /* section rules in articles take a touch of gold */
