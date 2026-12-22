@@ -243,6 +243,12 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/bylaws-regulations/reglement-fonds-de-roulement-6-2023/"/>
   </url>
   <url>
+    <loc>https://ormstownobserver.ca/en/calendar/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/calendar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/calendrier/"/>
+  </url>
+  <url>
     <loc>https://ormstownobserver.ca/en/church-street/</loc>
     <lastmod>2026-10-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/church-street/"/>
@@ -727,6 +733,12 @@
     <lastmod>2026-10-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/bylaws-regulations/conditional-uses-156-2023/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/bylaws-regulations/reglement-usages-conditionnels-156-2023/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/calendrier/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/calendar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/calendrier/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/communaute/evenements-des-fetes-2026/</loc>

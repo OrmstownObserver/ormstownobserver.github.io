@@ -43,6 +43,11 @@ try {
 
 const errors = [];
 const warnings = [];
+
+// calendar.js shows the same events, so it must allow the same source hosts.
+const cal = fs.readFileSync(path.join(ROOT, 'calendar.js'), 'utf8');
+const calHosts = (/var HOSTS = \[([^\]]*)\]/.exec(cal) || ['', ''])[1];
+HOSTS.forEach((h) => { if (!calHosts.includes("'" + h + "'")) errors.push('calendar.js HOSTS is missing ' + h + ': add it there too'); });
 const isDate = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d));
 const str = (s) => typeof s === 'string' && s.trim() !== '';
 const today = new Date().toISOString().slice(0, 10);

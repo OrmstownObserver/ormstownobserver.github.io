@@ -444,6 +444,10 @@
         class="${isActive('/finances') ? 'is-active' : ''}">
         <span data-en>Municipal Ledger</span><span data-fr>Grand livre municipal</span>
       </a>
+      <a href="/en/calendar/" data-href-en="/en/calendar/" data-href-fr="/fr/calendrier/"
+        class="${isActive('/en/calendar') || isActive('/fr/calendrier') ? 'is-active' : ''}">
+        <span data-en>Community Calendar</span><span data-fr>Calendrier communautaire</span>
+      </a>
       <a href="/en/events/" data-href-en="/en/events/" data-href-fr="/fr/evenements/"
         class="${isActive('/en/events') || isActive('/fr/evenements') ? 'is-active' : ''}">
         <span data-en>Events in the Valley</span><span data-fr>Événements dans la vallée</span>
@@ -685,7 +689,10 @@
   }
 
   if(themeBtn && hasDesignSystem){
-    themeBtn.hidden = false;
+    // A page can be light only: <html data-theme-lock="light"> (the community
+    // calendar, 2026-12-22). No toggle there, and a saved dark choice is ignored.
+    var lightOnly = document.documentElement.getAttribute('data-theme-lock') === 'light';
+    themeBtn.hidden = lightOnly;
 
     var currentTheme = function(){
       var set = document.documentElement.getAttribute('data-theme');
@@ -702,7 +709,7 @@
     // chosen gets dark; an explicit choice from the toggle always wins.
     var savedTheme = null;
     try{ savedTheme = localStorage.getItem('observerTheme'); }catch(e){}
-    document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
+    document.documentElement.setAttribute('data-theme', lightOnly || savedTheme === 'light' ? 'light' : 'dark');
   }
 
   // ── LANG LOGIC ──
