@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "events": [
     {
       "id": "huntingdon-patinage-libre-hiver-2026-2027",
@@ -81,6 +81,24 @@
       "added": "2026-12-19"
     },
     {
+      "id": "ormstown-conseil-janvier-2027",
+      "date": "2027-01-11",
+      "town": "ormstown",
+      "kind": "civic",
+      "times_en": "6:30 p.m.",
+      "times_fr": "18 h 30",
+      "title_en": "Ormstown council: regular sitting",
+      "title_fr": "Conseil d'Ormstown : séance ordinaire",
+      "text_en": "First regular council sitting of 2027, on a Monday set by the 2027 calendar. The notice does not name the room; agenda not posted yet.",
+      "text_fr": "Première séance ordinaire du conseil en 2027, un lundi fixé par le calendrier 2027. L'avis ne précise pas la salle; l'ordre du jour n'est pas encore publié.",
+      "source": {
+        "label_en": "Town of Ormstown, public notice of the 2027 council calendar (Dec. 8, 2026, in French)",
+        "label_fr": "Municipalité d'Ormstown, avis public du calendrier des séances 2027 (8 déc. 2026)",
+        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Adoption-calendrier-municipal-2027.pdf"
+      },
+      "added": "2026-12-21"
+    },
+    {
       "id": "franklin-carnaval-hiver-2027",
       "date": "2027-01-16",
       "town": "franklin",
@@ -101,6 +119,22 @@
       "added": "2026-12-19"
     },
     {
+      "id": "mrc-conseil-regional-janvier-2027",
+      "date": "2027-01-20",
+      "town": "huntingdon",
+      "kind": "civic",
+      "title_en": "MRC du Haut-Saint-Laurent: regional council sitting",
+      "title_fr": "MRC du Haut-Saint-Laurent : séance régulière du Conseil régional",
+      "text_en": "Regular sitting of the regional council of the MRC, made up of the mayors of the 13 municipalities. The MRC lists it in Huntingdon; time and room not posted yet.",
+      "text_fr": "Séance régulière du Conseil régional de la MRC, formé des maires et mairesses des 13 municipalités. La MRC l'inscrit à Huntingdon; l'heure et la salle ne sont pas encore publiées.",
+      "source": {
+        "label_en": "MRC du Haut-Saint-Laurent, event listing (in French)",
+        "label_fr": "MRC du Haut-Saint-Laurent, fiche de l'événement",
+        "url": "https://www.mrchsl.com/evenement/src-jan-2027"
+      },
+      "added": "2026-12-21"
+    },
+    {
       "id": "adds-huntingdon-45-ans",
       "date": "2027-01-22",
       "town": "huntingdon",
@@ -117,6 +151,44 @@
         "url": "https://the-gleaner.com/this-that-in-town-december-16-2026/"
       },
       "added": "2026-12-19"
+    },
+    {
+      "id": "ormstown-conseil-fevrier-2027",
+      "date": "2027-02-01",
+      "town": "ormstown",
+      "kind": "civic",
+      "times_en": "6:30 p.m.",
+      "times_fr": "18 h 30",
+      "title_en": "Ormstown council: regular sitting",
+      "title_fr": "Conseil d'Ormstown : séance ordinaire",
+      "text_en": "Regular council sitting set by the 2027 calendar. The notice does not name the room; agenda not posted yet.",
+      "text_fr": "Séance ordinaire du conseil fixée par le calendrier 2027. L'avis ne précise pas la salle; l'ordre du jour n'est pas encore publié.",
+      "source": {
+        "label_en": "Town of Ormstown, public notice of the 2027 council calendar (Dec. 8, 2026, in French)",
+        "label_fr": "Municipalité d'Ormstown, avis public du calendrier des séances 2027 (8 déc. 2026)",
+        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Adoption-calendrier-municipal-2027.pdf"
+      },
+      "added": "2026-12-21"
+    },
+    {
+      "id": "marche-saint-valentin-huntingdon-2027",
+      "date": "2027-02-07",
+      "town": "huntingdon",
+      "kind": "market",
+      "times_en": "10 a.m. to 4 p.m.",
+      "times_fr": "10 h à 16 h",
+      "place": "Huntingdon Adult Education and Community Centre (HAECC), 24 York Street",
+      "place_fr": "Centre d'éducation des adultes et communautaire de Huntingdon (HAECC), 24, rue York",
+      "title_en": "Valentine's Day Market",
+      "title_fr": "Marché de la Saint-Valentin",
+      "text_en": "Winter market of the Huntingdon County Farmers' Market. Vendors and prices not posted yet.",
+      "text_fr": "Marché d'hiver du Marché fermier du comté de Huntingdon. Les exposants et les prix ne sont pas encore publiés.",
+      "source": {
+        "label_en": "Marché Fermier Huntingdon, market calendar (2027 markets)",
+        "label_fr": "Marché Fermier Huntingdon, calendrier des marchés (marchés 2027)",
+        "url": "https://www.marchefermierhuntingdon.ca/en/calendar/"
+      },
+      "added": "2026-12-21"
     }
   ]
 }
