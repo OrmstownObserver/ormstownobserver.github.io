@@ -1,0 +1,59 @@
+# Rebuilds the subscribable calendars in /calendars/ whenever their data changes.
+name: Calendar feeds
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - events.json
+      - bulletin.json
+      - town-calendar.json
+      - scripts/build_calendar_feeds.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: site-writer
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the feeds
+        run: python3 scripts/build_calendar_feeds.py
+
+      - name: Commit if changed
+        id: commit
+        run: |
+          git add calendars
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Feeds unchanged."; exit 0
+          fi
+          git config user.name "observer-calendar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "calendar: rebuild subscription feeds"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            sleep 5
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN may not start a Pages build on their own,
+      # so ask for one explicitly.
+      - name: Request a Pages build
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will deploy it."

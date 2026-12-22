@@ -1,0 +1,235 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Ormstown Observer//Community calendar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Conseil d’Ormstown
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-ormstown-seance-budget-2027@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Conseil d'Ormstown : séance extraordinaire sur le budget 2027
+DESCRIPTION:18 h\nLe conseil adopte le budget 2027 et le programme trienn
+ al d'immobilisations 2027-2029. Les délibérations et la période de qu
+ estions portent exclusivement sur le budget.\nhttps://www.ormstown.ca/wp
+ -content/uploads/AVIS_Seance-extraordinaire-Budget_21-decembre-2026.pdf
+LOCATION:Hôtel de ville\, 5\, rue Gale
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ormstown-seance-reglements-21-decembre-2026@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Conseil d'Ormstown : séance extraordinaire sur le règlement de 
+ taxation 2027
+DESCRIPTION:19 h\nAu programme notamment : le règlement de taxation 2027
+  (1-2027)\, le règlement 6-2026 sur le fonds de roulement\, un avis de 
+ motion et un projet de règlement d'emprunt 177-2027\, et une période d
+ e questions.\nhttps://www.ormstown.ca/wp-content/uploads/2.-ODJ_SE_Regle
+ ments_21-decembre-2026_19H.pdf
+LOCATION:Hôtel de ville\, 5\, rue Gale
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-01-11@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270111T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 8 janvier.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adopt
+ ion-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-02-01@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270201T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 29 janvier.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adop
+ tion-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-03-01@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270301T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 26 février.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Ado
+ ption-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-04-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270405T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 2 avril.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adoptio
+ n-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-05-03@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270503T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 30 avril.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adopti
+ on-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-06-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270607T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 4 juin.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adoption
+ -calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-07-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270705T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 2 juillet.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adopt
+ ion-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-08-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270802T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 30 juillet.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adop
+ tion-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-09-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270907T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 3 septembre.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Ado
+ ption-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-10-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271004T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 1er octobre.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Ado
+ ption-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-11-01@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271101T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 29 octobre.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Adop
+ tion-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:council-2027-12-06@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271206T183000
+SUMMARY:Séance du conseil
+DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
+ andes et lettres doivent parvenir à la Municipalité au plus tard le ve
+ ndredi 3 décembre.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Ado
+ ption-calendrier-municipal-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance du conseil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

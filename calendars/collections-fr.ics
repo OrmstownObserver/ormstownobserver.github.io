@@ -1,0 +1,2045 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Ormstown Observer//Community calendar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Collectes à Ormstown
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:garbage-2026-12-22@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/calendrier-ormstown-2026-francais.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2026-12-24@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/calendrier-ormstown-2026-francais.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2026-12-29@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/calendrier-ormstown-2026-francais.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trees-2027-01-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Sapins de Noël
+DESCRIPTION:Sapins naturels en bordure de rue\, sans décorations\, lumi
+ ères\, guirlandes ni crochets.\nhttps://www.ormstown.ca/wp-content/uplo
+ ads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sapins de Noël
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-01-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-01-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trees-2027-01-11@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Sapins de Noël
+DESCRIPTION:Sapins naturels en bordure de rue\, sans décorations\, lumi
+ ères\, guirlandes ni crochets.\nhttps://www.ormstown.ca/wp-content/uplo
+ ads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sapins de Noël
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-01-12@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-01-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-01-21@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-01-26@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-02-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-02-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-02-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-02-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270213T090000
+DTEND;TZID=America/Toronto:20270213T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-02-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-02-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-02-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-02-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-03-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-03-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-03-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-03-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270313T090000
+DTEND;TZID=America/Toronto:20270313T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-03-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-03-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-03-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-03-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-03-30@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-04-01@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-04-06@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-04-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270409T090000
+DTEND;TZID=America/Toronto:20270409T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-04-10@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270410T090000
+DTEND;TZID=America/Toronto:20270410T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:branches-2027-04-12@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:Branches
+DESCRIPTION:Ne pas les attacher. Les placer toutes dans le même sens\, i
+ déalement moins de 6 cm de diamètre et de 120 cm de long.\nhttps://www
+ .ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Branches
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-04-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-04-15@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leaves-2027-04-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+TRANSP:TRANSPARENT
+SUMMARY:Feuilles
+DESCRIPTION:Sacs en papier et feuilles mortes seulement : ni gazon\, ni t
+ erre\, ni branches.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRI
+ ER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feuilles
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-04-20@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-04-20@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-04-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270423T090000
+DTEND;TZID=America/Toronto:20270423T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-04-24@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270424T090000
+DTEND;TZID=America/Toronto:20270424T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-04-27@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-04-29@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-05-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-05-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270507T090000
+DTEND;TZID=America/Toronto:20270507T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-05-08@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270508T090000
+DTEND;TZID=America/Toronto:20270508T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:leaves-2027-05-10@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+TRANSP:TRANSPARENT
+SUMMARY:Feuilles
+DESCRIPTION:Sacs en papier et feuilles mortes seulement : ni gazon\, ni t
+ erre\, ni branches.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRI
+ ER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feuilles
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-05-11@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-05-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-05-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-05-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-05-21@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270521T090000
+DTEND;TZID=America/Toronto:20270521T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-05-22@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270522T090000
+DTEND;TZID=America/Toronto:20270522T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-05-25@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-05-27@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-06-01@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-06-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270604T090000
+DTEND;TZID=America/Toronto:20270604T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-06-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270605T090000
+DTEND;TZID=America/Toronto:20270605T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-06-08@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-06-10@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-06-15@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-06-15@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-06-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270618T090000
+DTEND;TZID=America/Toronto:20270618T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-06-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270619T090000
+DTEND;TZID=America/Toronto:20270619T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-06-22@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-06-24@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-06-29@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270702T090000
+DTEND;TZID=America/Toronto:20270702T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-03@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270703T090000
+DTEND;TZID=America/Toronto:20270703T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-07-06@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-07-08@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-07-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270716T090000
+DTEND;TZID=America/Toronto:20270716T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-17@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270717T090000
+DTEND;TZID=America/Toronto:20270717T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-07-20@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-07-20@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-07-22@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-07-27@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-30@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270730T090000
+DTEND;TZID=America/Toronto:20270730T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-07-31@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270731T090000
+DTEND;TZID=America/Toronto:20270731T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-08-03@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-08-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-08-10@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-08-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270813T090000
+DTEND;TZID=America/Toronto:20270813T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-08-14@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270814T090000
+DTEND;TZID=America/Toronto:20270814T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-08-17@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-08-17@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-08-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-08-24@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-08-27@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270827T090000
+DTEND;TZID=America/Toronto:20270827T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-08-28@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270828T090000
+DTEND;TZID=America/Toronto:20270828T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-08-31@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-09-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-09-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-09-10@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270910T090000
+DTEND;TZID=America/Toronto:20270910T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-09-11@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270911T090000
+DTEND;TZID=America/Toronto:20270911T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:branches-2027-09-13@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+TRANSP:TRANSPARENT
+SUMMARY:Branches
+DESCRIPTION:Ne pas les attacher. Les placer toutes dans le même sens\, i
+ déalement moins de 6 cm de diamètre et de 120 cm de long.\nhttps://www
+ .ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Branches
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-09-14@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-09-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-09-21@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-09-21@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-09-24@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270924T090000
+DTEND;TZID=America/Toronto:20270924T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-09-25@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20270925T090000
+DTEND;TZID=America/Toronto:20270925T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-09-28@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-09-30@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-10-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-10-08@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271008T090000
+DTEND;TZID=America/Toronto:20271008T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-10-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271009T090000
+DTEND;TZID=America/Toronto:20271009T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-10-12@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-10-14@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leaves-2027-10-18@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+TRANSP:TRANSPARENT
+SUMMARY:Feuilles
+DESCRIPTION:Sacs en papier et feuilles mortes seulement : ni gazon\, ni t
+ erre\, ni branches.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRI
+ ER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feuilles
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-10-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-10-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-10-22@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271022T090000
+DTEND;TZID=America/Toronto:20271022T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-10-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271023T090000
+DTEND;TZID=America/Toronto:20271023T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-10-26@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-10-28@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-11-02@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-11-05@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271105T090000
+DTEND;TZID=America/Toronto:20271105T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-11-06@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271106T090000
+DTEND;TZID=America/Toronto:20271106T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:branches-2027-11-08@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+TRANSP:TRANSPARENT
+SUMMARY:Branches
+DESCRIPTION:Ne pas les attacher. Les placer toutes dans le même sens\, i
+ déalement moins de 6 cm de diamètre et de 120 cm de long.\nhttps://www
+ .ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Branches
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-11-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-11-11@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leaves-2027-11-15@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+TRANSP:TRANSPARENT
+SUMMARY:Feuilles
+DESCRIPTION:Sacs en papier et feuilles mortes seulement : ni gazon\, ni t
+ erre\, ni branches.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRI
+ ER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feuilles
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bulky-2027-11-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+TRANSP:TRANSPARENT
+SUMMARY:Objets volumineux
+DESCRIPTION:À déposer en bordure de rue la veille\, sans nuire à la ci
+ rculation.\nhttps://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTO
+ WN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Objets volumineux
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-11-16@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-11-19@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271119T090000
+DTEND;TZID=America/Toronto:20271119T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-11-20@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271120T090000
+DTEND;TZID=America/Toronto:20271120T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-11-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-11-25@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-11-30@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-12-03@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271203T090000
+DTEND;TZID=America/Toronto:20271203T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:ecocentre-2027-12-04@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Toronto:20271204T090000
+DTEND;TZID=America/Toronto:20271204T120000
+SUMMARY:Écocentre ouvert
+DESCRIPTION:Gratuit pour les résidents d’Ormstown. Certaines matières
+  sont limitées à deux visites par année.\nhttps://www.ormstown.ca/wp-
+ content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+LOCATION:9\, rue Saint-Paul\, Ormstown
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-12-07@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-12-09@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-12-14@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-12-21@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recycling-2027-12-23@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+TRANSP:TRANSPARENT
+SUMMARY:Recyclage
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ ac bleu : contenants\, emballages et imprimés.\nhttps://www.ormstown.ca
+ /wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recyclage
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:garbage-2027-12-28@ormstownobserver.ca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+TRANSP:TRANSPARENT
+SUMMARY:Ordures
+DESCRIPTION:À sortir après 18 h la veille et avant 7 h le jour même. B
+ acs roulants\, roues vers la maison.\nhttps://www.ormstown.ca/wp-content
+ /uploads/CALENDRIER-ORMSTOWN-WEB.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ordures
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

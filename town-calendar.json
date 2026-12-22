@@ -1,0 +1,357 @@
+{
+ "updated": "2026-12-22",
+ "sources": {
+  "calendar": {
+   "label_en": "Town of Ormstown, 2027 municipal calendar (in French)",
+   "label_fr": "Municipalité d’Ormstown, calendrier municipal 2027",
+   "url": "https://www.ormstown.ca/wp-content/uploads/CALENDRIER-ORMSTOWN-WEB.pdf"
+  },
+  "calendar2026": {
+   "label_en": "Town of Ormstown, 2026 collection calendar (in French)",
+   "label_fr": "Municipalité d’Ormstown, calendrier des collectes 2026",
+   "url": "https://www.ormstown.ca/wp-content/uploads/calendrier-ormstown-2026-francais.pdf"
+  },
+  "rules": {
+   "label_en": "Town of Ormstown, waste page (in French)",
+   "label_fr": "Municipalité d’Ormstown, gestion des matières résiduelles",
+   "url": "https://www.ormstown.ca/services/services-essentiels/gestion-des-matieres-residuelles"
+  },
+  "council": {
+   "label_en": "Town of Ormstown, notice of the 2027 sittings (in French)",
+   "label_fr": "Municipalité d’Ormstown, avis du calendrier des séances 2027",
+   "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Adoption-calendrier-municipal-2027.pdf"
+  },
+  "erratum": {
+   "label_en": "Town of Ormstown, correction (Dec. 16, 2026, in French)",
+   "label_fr": "Municipalité d’Ormstown, erratum (16 déc. 2026)",
+   "url": "https://www.ormstown.ca/actualites/nouvelles-et-communiques/le-calendrier-municipal-2027-est-arrive/"
+  }
+ },
+ "services": {
+  "garbage": {
+   "title_en": "Garbage",
+   "title_fr": "Ordures",
+   "text_en": "Put out after 6 p.m. the evening before and before 7 a.m. on the day. Rolling bins, wheels toward the house.",
+   "text_fr": "À sortir après 18 h la veille et avant 7 h le jour même. Bacs roulants, roues vers la maison.",
+   "dates": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-30",
+    "2027-04-06",
+    "2027-04-13",
+    "2027-04-20",
+    "2027-04-27",
+    "2027-05-04",
+    "2027-05-11",
+    "2027-05-18",
+    "2027-05-25",
+    "2027-06-01",
+    "2027-06-08",
+    "2027-06-15",
+    "2027-06-22",
+    "2027-06-29",
+    "2027-07-06",
+    "2027-07-13",
+    "2027-07-20",
+    "2027-07-27",
+    "2027-08-03",
+    "2027-08-10",
+    "2027-08-17",
+    "2027-08-24",
+    "2027-08-31",
+    "2027-09-07",
+    "2027-09-14",
+    "2027-09-21",
+    "2027-09-28",
+    "2027-10-05",
+    "2027-10-12",
+    "2027-10-19",
+    "2027-10-26",
+    "2027-11-02",
+    "2027-11-09",
+    "2027-11-16",
+    "2027-11-23",
+    "2027-11-30",
+    "2027-12-07",
+    "2027-12-14",
+    "2027-12-21",
+    "2027-12-28"
+   ]
+  },
+  "recycling": {
+   "title_en": "Recycling",
+   "title_fr": "Recyclage",
+   "text_en": "Put out after 6 p.m. the evening before and before 7 a.m. on the day. Blue bin: containers, packaging and printed paper.",
+   "text_fr": "À sortir après 18 h la veille et avant 7 h le jour même. Bac bleu : contenants, emballages et imprimés.",
+   "dates": [
+    "2026-12-24",
+    "2027-01-07",
+    "2027-01-21",
+    "2027-02-04",
+    "2027-02-18",
+    "2027-03-04",
+    "2027-03-18",
+    "2027-04-01",
+    "2027-04-15",
+    "2027-04-29",
+    "2027-05-13",
+    "2027-05-27",
+    "2027-06-10",
+    "2027-06-24",
+    "2027-07-08",
+    "2027-07-22",
+    "2027-08-05",
+    "2027-08-19",
+    "2027-09-02",
+    "2027-09-16",
+    "2027-09-30",
+    "2027-10-14",
+    "2027-10-28",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-12-09",
+    "2027-12-23"
+   ]
+  },
+  "bulky": {
+   "title_en": "Bulky items",
+   "title_fr": "Objets volumineux",
+   "text_en": "Put at the curb the evening before, without blocking traffic.",
+   "text_fr": "À déposer en bordure de rue la veille, sans nuire à la circulation.",
+   "dates": [
+    "2027-02-16",
+    "2027-03-16",
+    "2027-04-20",
+    "2027-05-18",
+    "2027-06-15",
+    "2027-07-20",
+    "2027-08-17",
+    "2027-09-21",
+    "2027-10-19",
+    "2027-11-16"
+   ]
+  },
+  "leaves": {
+   "title_en": "Leaves",
+   "title_fr": "Feuilles",
+   "text_en": "Paper bags only, dead leaves only: no grass, soil or branches.",
+   "text_fr": "Sacs en papier et feuilles mortes seulement : ni gazon, ni terre, ni branches.",
+   "dates": [
+    "2027-04-19",
+    "2027-05-10",
+    "2027-10-18",
+    "2027-11-15"
+   ]
+  },
+  "branches": {
+   "title_en": "Branches",
+   "title_fr": "Branches",
+   "text_en": "Do not tie them. Lay them all in the same direction, ideally under 6 cm thick and 120 cm long.",
+   "text_fr": "Ne pas les attacher. Les placer toutes dans le même sens, idéalement moins de 6 cm de diamètre et de 120 cm de long.",
+   "dates": [
+    "2027-04-12",
+    "2027-09-13",
+    "2027-11-08"
+   ]
+  },
+  "trees": {
+   "title_en": "Christmas trees",
+   "title_fr": "Sapins de Noël",
+   "text_en": "Natural trees at the curb, with every ornament, light, garland and hook removed.",
+   "text_fr": "Sapins naturels en bordure de rue, sans décorations, lumières, guirlandes ni crochets.",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11"
+   ]
+  },
+  "ecocentre": {
+   "title_en": "Écocentre open",
+   "title_fr": "Écocentre ouvert",
+   "times": [
+    "09:00",
+    "12:00"
+   ],
+   "times_en": "9 a.m. to noon",
+   "times_fr": "9 h à 12 h",
+   "place": "9 rue Saint-Paul",
+   "place_fr": "9, rue Saint-Paul",
+   "text_en": "Free for Ormstown residents. Some materials are limited to two visits a year.",
+   "text_fr": "Gratuit pour les résidents d’Ormstown. Certaines matières sont limitées à deux visites par année.",
+   "dates": [
+    "2027-02-13",
+    "2027-03-13",
+    "2027-04-09",
+    "2027-04-10",
+    "2027-04-23",
+    "2027-04-24",
+    "2027-05-07",
+    "2027-05-08",
+    "2027-05-21",
+    "2027-05-22",
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-18",
+    "2027-06-19",
+    "2027-07-02",
+    "2027-07-03",
+    "2027-07-16",
+    "2027-07-17",
+    "2027-07-30",
+    "2027-07-31",
+    "2027-08-13",
+    "2027-08-14",
+    "2027-08-27",
+    "2027-08-28",
+    "2027-09-10",
+    "2027-09-11",
+    "2027-09-24",
+    "2027-09-25",
+    "2027-10-08",
+    "2027-10-09",
+    "2027-10-22",
+    "2027-10-23",
+    "2027-11-05",
+    "2027-11-06",
+    "2027-11-19",
+    "2027-11-20",
+    "2027-12-03",
+    "2027-12-04"
+   ]
+  },
+  "council": {
+   "title_en": "Council sitting",
+   "title_fr": "Séance du conseil",
+   "times": [
+    "18:30",
+    null
+   ],
+   "times_en": "6:30 p.m.",
+   "times_fr": "18 h 30",
+   "text_en": "Regular sitting, with two question periods. Letters and requests must reach the Town by {deadline}.",
+   "text_fr": "Séance ordinaire, avec deux périodes de questions. Les demandes et lettres doivent parvenir à la Municipalité au plus tard le {deadline}.",
+   "dates": [
+    "2027-01-11",
+    "2027-02-01",
+    "2027-03-01",
+    "2027-04-05",
+    "2027-05-03",
+    "2027-06-07",
+    "2027-07-05",
+    "2027-08-02",
+    "2027-09-07",
+    "2027-10-04",
+    "2027-11-01",
+    "2027-12-06"
+   ]
+  },
+  "garagesale": {
+   "title_en": "Garage sale weekend",
+   "title_fr": "Ventes-débarras",
+   "text_en": "One of the two garage sale weekends on the Town’s calendar.",
+   "text_fr": "L’une des deux fins de semaine de ventes-débarras au calendrier de la Municipalité.",
+   "dates": [
+    "2027-05-22",
+    "2027-05-23",
+    "2027-05-24",
+    "2027-09-04",
+    "2027-09-05",
+    "2027-09-06"
+   ]
+  }
+ },
+ "notes": [
+  {
+   "id": "no-sitting-jan-18",
+   "date": "2027-01-18",
+   "title_en": "No council sitting today",
+   "title_fr": "Pas de séance du conseil aujourd’hui",
+   "text_en": "The printed calendar shows a sitting on January 18. The Town has corrected it: council sits on January 11.",
+   "text_fr": "Le calendrier imprimé indique une séance le 18 janvier. La Municipalité a corrigé : le conseil siège le 11 janvier.",
+   "source": "erratum"
+  }
+ ],
+ "holidays": {
+  "2026-12-25": [
+   "Christmas",
+   "Noël"
+  ],
+  "2027-01-01": [
+   "New Year’s Day",
+   "Jour de l’An"
+  ],
+  "2027-03-14": [
+   "Clocks go forward",
+   "On avance l’heure"
+  ],
+  "2027-03-26": [
+   "Good Friday",
+   "Vendredi saint"
+  ],
+  "2027-03-28": [
+   "Easter",
+   "Pâques"
+  ],
+  "2027-03-29": [
+   "Easter Monday",
+   "Lundi de Pâques"
+  ],
+  "2027-05-24": [
+   "Patriots’ Day / Victoria Day",
+   "Journée des patriotes"
+  ],
+  "2027-06-24": [
+   "Fête nationale",
+   "Fête nationale"
+  ],
+  "2027-07-01": [
+   "Canada Day",
+   "Fête du Canada"
+  ],
+  "2027-09-06": [
+   "Labour Day",
+   "Fête du Travail"
+  ],
+  "2027-10-11": [
+   "Thanksgiving",
+   "Action de grâce"
+  ],
+  "2027-11-07": [
+   "Clocks go back",
+   "On recule l’heure"
+  ],
+  "2027-11-11": [
+   "Remembrance Day",
+   "Jour du Souvenir"
+  ],
+  "2027-12-25": [
+   "Christmas",
+   "Noël"
+  ]
+ },
+ "bulletin_days": {
+  "mrc-hsl-holiday-bus-closures-2026-2027": {
+   "days": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "short_en": "No MRC buses",
+   "short_fr": "Pas d’autobus MRC"
+  }
+ },
+ "bulletin_standing": {
+  "winter-parking-ban-2026": "2027-05-15"
+ }
+}
