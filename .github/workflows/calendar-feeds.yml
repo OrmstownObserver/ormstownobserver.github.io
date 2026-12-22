@@ -9,14 +9,17 @@ on:
       - bulletin.json
       - town-calendar.json
       - scripts/build_calendar_feeds.py
+      - .github/workflows/calendar-feeds.yml
   workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
 
+# Its own group: in the shared site-writer queue a waiting run is cancelled when
+# another writer starts. The push step below rebases and retries.
 concurrency:
-  group: site-writer
+  group: calendar-feeds
   cancel-in-progress: false
 
 jobs:
