@@ -16,14 +16,15 @@
 # If something is wrong, GitHub emails you and the homepage keeps the last good version.
 
 hero:
-  path: /en/council-watch/december-21-2026-preview/
+  path: /en/council-watch/december-21-2026/
   sitting: 2026-12-21
-  label_en: Council Watch · Budget preview
-  label_fr: Conseil municipal · Aperçu du budget
-  image: /images/council-watch-december-21-2026-preview.jpg
-  position: center 30%
-  alt_en: Bar chart of Ormstown’s adopted budgets, 2023 to 2026, with a dashed outline and a question mark for 2027.
-  alt_fr: Graphique à barres des budgets adoptés d’Ormstown, de 2023 à 2026, avec un contour pointillé et un point d’interrogation pour 2027.
+  label_en: Council Watch · Budget 2027
+  label_fr: Conseil municipal · Budget 2027
+  image: /images/council-watch-december-21-2026.jpg
+  position: center 40%
+  tone: bright
+  alt_en: Bar chart comparing property values (up 34.25%), total tax revenue (up 3.25%) and the residential tax rate (down 16.98%).
+  alt_fr: Graphique à barres comparant les valeurs foncières (hausse de 34,25 %), le revenu total des taxes (hausse de 3,25 %) et le taux résidentiel (baisse de 16,98 %).
   credit: Chart, The Ormstown Observer
 
 cards:
