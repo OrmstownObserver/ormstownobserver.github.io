@@ -2,27 +2,28 @@
   "version": 1,
   "source": "front-page-slots.yml",
   "hero": {
-    "slug": "council-watch-december-21-2026-preview",
-    "path_en": "/en/council-watch/december-21-2026-preview/",
-    "path_fr": "/fr/conseil-municipal/21-decembre-2026-apercu/",
-    "label_en": "Council Watch · Budget preview",
-    "label_fr": "Conseil municipal · Aperçu du budget",
-    "hed_en": "Budget preview: what Ormstown decides on Dec. 21, in charts",
-    "hed_fr": "Aperçu du budget : ce qu’Ormstown décide le 21 décembre, en graphiques",
-    "deck_en": "Ormstown council adopts its 2027 budget, 2027–2029 capital plan and 2027 tax rates on Monday, December 21, 2026. The 2026 baseline in charts: where the money comes from, where it goes, what the tax rate pays for, and the projects planned for 2027.",
-    "deck_fr": "Le conseil d’Ormstown adopte le budget 2027, le PTI 2027-2029 et les taux de taxes 2027 le lundi 21 décembre 2026. Le point de départ de 2026 en graphiques : d’où vient l’argent, où il va, ce que paie le taux de taxe et les projets prévus en 2027.",
+    "slug": "council-watch-december-21-2026",
+    "path_en": "/en/council-watch/december-21-2026/",
+    "path_fr": "/fr/conseil-municipal/21-decembre-2026/",
+    "label_en": "Council Watch · Budget 2027",
+    "label_fr": "Conseil municipal · Budget 2027",
+    "hed_en": "Ormstown’s property values jump by a third. Its taxes don’t.",
+    "hed_fr": "Les valeurs foncières d’Ormstown bondissent d’un tiers. Les taxes, non.",
+    "deck_en": "Ormstown’s 2027 budget, adopted Dec. 21, 2026, cuts tax rates to absorb a 34% jump in property values. Estimate your bill, see where the money goes and the $79.3-million plan built around Québec grants.",
+    "deck_fr": "Le budget 2027 d’Ormstown, adopté le 21 décembre 2026, baisse les taux pour absorber une hausse de 34 % des valeurs. Estimez votre compte, voyez où va l’argent et le PTI de 79,3 M$ bâti autour des subventions de Québec.",
     "icon": "council",
     "meta_en": "Sitting of December 21, 2026",
     "meta_fr": "Séance du 21 décembre 2026",
-    "cta_en": "Read the story →",
-    "cta_fr": "Lire l’article →",
+    "cta_en": "Read the recap →",
+    "cta_fr": "Lire le compte rendu →",
     "image": {
-      "src": "/images/council-watch-december-21-2026-preview.jpg",
-      "position": "center 30%",
+      "src": "/images/council-watch-december-21-2026.jpg",
+      "position": "center 40%",
       "credit": "Chart, The Ormstown Observer",
-      "alt_en": "Bar chart of Ormstown’s adopted budgets, 2023 to 2026, with a dashed outline and a question mark for 2027.",
-      "alt_fr": "Graphique à barres des budgets adoptés d’Ormstown, de 2023 à 2026, avec un contour pointillé et un point d’interrogation pour 2027."
-    }
+      "alt_en": "Bar chart comparing property values (up 34.25%), total tax revenue (up 3.25%) and the residential tax rate (down 16.98%).",
+      "alt_fr": "Graphique à barres comparant les valeurs foncières (hausse de 34,25 %), le revenu total des taxes (hausse de 3,25 %) et le taux résidentiel (baisse de 16,98 %)."
+    },
+    "tone": "bright"
   },
   "cards": [
     {
