@@ -268,7 +268,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -313,6 +313,12 @@
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026-preview/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026-apercu/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/en/council-watch/december-21-2026/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/en/council-watch/december-7-2026-preview/</loc>
@@ -760,7 +766,7 @@
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/"/>
   </url>
@@ -799,6 +805,12 @@
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026-preview/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026-apercu/"/>
+  </url>
+  <url>
+    <loc>https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ormstownobserver.ca/en/council-watch/december-21-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ormstownobserver.ca/fr/conseil-municipal/21-decembre-2026/"/>
   </url>
   <url>
     <loc>https://ormstownobserver.ca/fr/conseil-municipal/23-novembre-2026/</loc>
