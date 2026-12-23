@@ -20,12 +20,12 @@ hero:
   sitting: 2026-12-21
   label_en: Council Watch · Budget 2027
   label_fr: Conseil municipal · Budget 2027
-  image: /images/council-watch-december-21-2026.jpg
-  position: center 40%
+  image: /images/council-watch-december-21-2026-cover.jpg
+  position: center 30%
   tone: bright
-  alt_en: Bar chart comparing property values (up 34.25%), total tax revenue (up 3.25%) and the residential tax rate (down 16.98%).
-  alt_fr: Graphique à barres comparant les valeurs foncières (hausse de 34,25 %), le revenu total des taxes (hausse de 3,25 %) et le taux résidentiel (baisse de 16,98 %).
-  credit: Chart, The Ormstown Observer
+  alt_en: Illustration headed Budget 2027 showing property values up 34 percent and the residential tax rate down 17 percent.
+  alt_fr: Illustration intitulée Budget 2027 montrant les valeurs foncières en hausse de 34 pour cent et le taux de taxe résidentiel en baisse de 17 pour cent.
+  credit: Illustration, The Ormstown Observer
 
 cards:
   - path: /en/community/holiday-events-2026/
