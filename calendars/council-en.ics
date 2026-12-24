@@ -25,34 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev-ormstown-seance-budget-2027@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
-SUMMARY:Ormstown council: special sitting on the 2027 budget
-DESCRIPTION:6 p.m.\nCouncil adopts the 2027 budget and the 2027–2029 ca
- pital plan. Discussion and questions at this sitting are limited to the 
- budget.\nhttps://www.ormstown.ca/wp-content/uploads/AVIS_Seance-extraord
- inaire-Budget_21-decembre-2026.pdf
-LOCATION:Town hall\, 5 rue Gale
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-ormstown-seance-reglements-21-decembre-2026@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
-SUMMARY:Ormstown council: special sitting on the 2027 tax-rate bylaw
-DESCRIPTION:7 p.m.\nItems include the 2027 tax-rate bylaw (1-2027)\, byla
- w 6-2026 on the working fund\, a notice of motion and draft for borrowin
- g bylaw 177-2027\, and a question period.\nhttps://www.ormstown.ca/wp-co
- ntent/uploads/2.-ODJ_SE_Reglements_21-decembre-2026_19H.pdf
-LOCATION:Town hall\, 5 rue Gale
-END:VEVENT
-BEGIN:VEVENT
 UID:council-2027-01-11@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270111T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -66,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-02-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270201T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -80,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-03-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270301T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -94,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-04-05@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270405T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -108,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-05-03@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270503T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -122,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-06-07@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270607T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -136,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-07-05@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270705T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -150,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-08-02@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270802T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -164,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-09-07@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270907T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -178,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-10-04@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271004T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -192,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-11-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271101T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ
@@ -206,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-12-06@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271206T183000
 SUMMARY:Council sitting
 DESCRIPTION:Regular sitting\, with two question periods. Letters and requ

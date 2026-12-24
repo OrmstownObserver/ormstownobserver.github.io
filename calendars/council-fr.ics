@@ -25,36 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev-ormstown-seance-budget-2027@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
-SUMMARY:Conseil d'Ormstown : séance extraordinaire sur le budget 2027
-DESCRIPTION:18 h\nLe conseil adopte le budget 2027 et le programme trienn
- al d'immobilisations 2027-2029. Les délibérations et la période de qu
- estions portent exclusivement sur le budget.\nhttps://www.ormstown.ca/wp
- -content/uploads/AVIS_Seance-extraordinaire-Budget_21-decembre-2026.pdf
-LOCATION:Hôtel de ville\, 5\, rue Gale
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-ormstown-seance-reglements-21-decembre-2026@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
-SUMMARY:Conseil d'Ormstown : séance extraordinaire sur le règlement de 
- taxation 2027
-DESCRIPTION:19 h\nAu programme notamment : le règlement de taxation 2027
-  (1-2027)\, le règlement 6-2026 sur le fonds de roulement\, un avis de 
- motion et un projet de règlement d'emprunt 177-2027\, et une période d
- e questions.\nhttps://www.ormstown.ca/wp-content/uploads/2.-ODJ_SE_Regle
- ments_21-decembre-2026_19H.pdf
-LOCATION:Hôtel de ville\, 5\, rue Gale
-END:VEVENT
-BEGIN:VEVENT
 UID:council-2027-01-11@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270111T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -69,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-02-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270201T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -84,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-03-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270301T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -99,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-04-05@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270405T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -114,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-05-03@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270503T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -129,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-06-07@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270607T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -144,7 +116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-07-05@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270705T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -159,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-08-02@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270802T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -174,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-09-07@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20270907T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -189,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-10-04@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271004T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -204,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-11-01@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271101T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
@@ -219,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:council-2027-12-06@ormstownobserver.ca
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/Toronto:20271206T183000
 SUMMARY:Séance du conseil
 DESCRIPTION:Séance ordinaire\, avec deux périodes de questions. Les dem
