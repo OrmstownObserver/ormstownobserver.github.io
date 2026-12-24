@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "events": [
     {
       "id": "huntingdon-patinage-libre-hiver-2026-2027",
@@ -19,46 +19,6 @@
         "label_en": "The Gleaner, This & That in Town (Dec. 16, 2026)",
         "label_fr": "The Gleaner, This & That in Town (16 déc. 2026, en anglais)",
         "url": "https://the-gleaner.com/this-that-in-town-december-16-2026/"
-      },
-      "added": "2026-12-19"
-    },
-    {
-      "id": "ormstown-seance-budget-2027",
-      "date": "2026-12-21",
-      "town": "ormstown",
-      "kind": "civic",
-      "times_en": "6 p.m.",
-      "times_fr": "18 h",
-      "place": "Town hall, 5 rue Gale",
-      "place_fr": "Hôtel de ville, 5, rue Gale",
-      "title_en": "Ormstown council: special sitting on the 2027 budget",
-      "title_fr": "Conseil d'Ormstown : séance extraordinaire sur le budget 2027",
-      "text_en": "Council adopts the 2027 budget and the 2027–2029 capital plan. Discussion and questions at this sitting are limited to the budget.",
-      "text_fr": "Le conseil adopte le budget 2027 et le programme triennal d'immobilisations 2027-2029. Les délibérations et la période de questions portent exclusivement sur le budget.",
-      "source": {
-        "label_en": "Town of Ormstown, public notice (in French)",
-        "label_fr": "Municipalité d'Ormstown, avis public",
-        "url": "https://www.ormstown.ca/wp-content/uploads/AVIS_Seance-extraordinaire-Budget_21-decembre-2026.pdf"
-      },
-      "added": "2026-12-19"
-    },
-    {
-      "id": "ormstown-seance-reglements-21-decembre-2026",
-      "date": "2026-12-21",
-      "town": "ormstown",
-      "kind": "civic",
-      "times_en": "7 p.m.",
-      "times_fr": "19 h",
-      "place": "Town hall, 5 rue Gale",
-      "place_fr": "Hôtel de ville, 5, rue Gale",
-      "title_en": "Ormstown council: special sitting on the 2027 tax-rate bylaw",
-      "title_fr": "Conseil d'Ormstown : séance extraordinaire sur le règlement de taxation 2027",
-      "text_en": "Items include the 2027 tax-rate bylaw (1-2027), bylaw 6-2026 on the working fund, a notice of motion and draft for borrowing bylaw 177-2027, and a question period.",
-      "text_fr": "Au programme notamment : le règlement de taxation 2027 (1-2027), le règlement 6-2026 sur le fonds de roulement, un avis de motion et un projet de règlement d'emprunt 177-2027, et une période de questions.",
-      "source": {
-        "label_en": "Town of Ormstown, agenda (in French)",
-        "label_fr": "Municipalité d'Ormstown, ordre du jour",
-        "url": "https://www.ormstown.ca/wp-content/uploads/2.-ODJ_SE_Reglements_21-decembre-2026_19H.pdf"
       },
       "added": "2026-12-19"
     },
